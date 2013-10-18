@@ -1,4 +1,4 @@
-1. # Introduction to **Yarg**
+# Introduction to **Yarg**
 This library has been developed to simplify reports generation. Basically it allows to create a template in most common formats (doc, docs, xls, xlsx, html, ftl) and fill it with data loaded by sql, groovy or smth else.
 
 **Yarg** introduces common report structure, describing how to load data, how to structurize it, how to convert it and how to show it to user. Details will be described in **Data structure** item.
