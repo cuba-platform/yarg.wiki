@@ -6,6 +6,12 @@ This library has been developed to simplify reports generation. Basically it all
 **Yarg** separate report generation process into several steps - data loading, data conversion, templates filling. On each step you can select certain sort of actions to do. So each of this steps introduces a concept in the library: data loading introduces ReportDataLoader abstraction, data conversion introduces ReportFieldsConverter abstraction, templates filling introduces ReportFormatter abstraction. All of them will be described in **Data loaders** and **Formatters** items.
 
 # Data structure
+Report is constructed from several parts.
+1. ReportParameters are basically user defined parameters for data loading and report generation.
+2. ReportBands are tree organized (parent - children) entities which describe how to load data to fill some template region.
+
+
+
 
 # Data loaders
 Data loaders: SqlDataLoader, GroovyDataLoader
