@@ -7,8 +7,8 @@ This library has been developed to simplify reports generation. Basically it all
 
 # Data structure
 Report is an object constructed from several parts.
-ReportParameters are basically user defined parameters for data loading and report generation.
-ReportBands are tree organized (parent - children) entities which describe how to load data to fill some template region.
+* ReportParameters are basically user defined parameters for data loading and report generation.
+* ReportBands are tree organized (parent - children) entities which describe how to load data to fill some template region.
 
 
 
