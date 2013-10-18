@@ -19,7 +19,7 @@ Report is an object constructed from several parts.
 Data loaders load data which will be inserted into template. There are several types of loaders provided by **Yarg** by default.
 
 ## SqlDataLoader
-This data loader load data from SQL-compatible databases. Below you can see an example of query.
+This data loader load data from SQL-compatible databases. See example below.
 
 ```
 select u.user_name as name, u.user_login as login, u.user_email as email
@@ -27,9 +27,18 @@ from users u
 where u.create_date < ${param1}
 ```
 
-This query select user's name, login and email for users which have been created before param1 date.
+This query select user's _name, login_ and _email_ for all users created before _param1_ date.
 
 ## GroovyDataLoader
+This data loader uses groovy to load arbitrary data from anywhere. See example below.
+```
+return [
+[
+'name':'John Doe',
+'login':'jdoe',
+'email':'johndoe@gmail.com'
+]]
+```
 
 # Formatters
 Report formatters: DocFormatter, DocxFormatter, HtmlFormatter, XLSFormatter, XlsxFormatter
