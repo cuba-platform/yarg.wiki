@@ -9,9 +9,11 @@ This library has been developed to simplify reports generation. Basically it all
 Report is an object constructed from several parts.
 * ReportParameters are basically user defined parameters for data loading and report generation.
 * ReportBands are tree organized (parent - children) entities which describe how to load data to fill some template region.
+* ReportQueries are included to bands and describe certain query (sql, groovy, etc)
+* ReportTemplates are documents (doc,docx,xls,xlsx,html) with special markup. 
+* ReportFieldFormats convert loaded data into apropriate format (date format, decimal format, etc).
 
-
-
+**TODO add picture** 
 
 # Data loaders
 Data loaders: SqlDataLoader, GroovyDataLoader
