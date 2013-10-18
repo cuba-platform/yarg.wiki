@@ -45,3 +45,6 @@ As you can see this script returns a list of maps ([] - groovy list, [:] - groov
 ## Note
 **DocFormatter uses OpenOffice API to create reports. If you need to deal with doc or odt templates - you have to install OpenOffice or LibreOffice and set connection url in Yarg properties. Will be described better below.**
 
+#Samples
+
+[IncomesTest](/core/test/sample/IncomesTest.java)
