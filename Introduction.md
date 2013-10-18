@@ -43,5 +43,5 @@ As you can see this script returns a list of maps ([] - groovy list, [:] - groov
 # Formatters
 **Yarg** provides following formatters by default: DocFormatter, DocxFormatter, HtmlFormatter, XLSFormatter, XlsxFormatter. Obviously each can process suitable type of template file.
 ## Note
-**DocFormatter uses OpenOffice server to create reports. If you need to deal with doc or odt templates - you have to install OpenOffice or LibreOffice and set connection url in **Yarg** properties. Will be described better below.**
+**DocFormatter uses OpenOffice server to create reports. If you need to deal with doc or odt templates - you have to install OpenOffice or LibreOffice and set connection url in Yarg properties. Will be described better below.**
 
