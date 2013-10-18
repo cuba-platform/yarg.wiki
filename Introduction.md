@@ -21,7 +21,7 @@ Data loaders load data which will be inserted into template. There are several t
 ## SqlDataLoader
 This data loader load data from SQL-compatible databases. See example below.
 
-```
+```sql
 select u.user_name as name, u.user_login as login, u.user_email as email
 from users u 
 where u.create_date < ${param1}
@@ -31,7 +31,7 @@ This query select user's _name, login_ and _email_ for all users created before 
 
 ## GroovyDataLoader
 This data loader uses groovy to load arbitrary data from anywhere. See example below.
-```
+```groovy
 return [[
 'name':'John Doe',
 'login':'jdoe',
@@ -41,4 +41,6 @@ return [[
 As you can see this script returns a list of maps ([] - groovy list, [:] - groovy map). You can write any groovy code but you have to return list of maps. That's the only restriction.
 
 # Formatters
-Report formatters: DocFormatter, DocxFormatter, HtmlFormatter, XLSFormatter, XlsxFormatter
+**Yarg** provides following formatters by default: DocFormatter, DocxFormatter, HtmlFormatter, XLSFormatter, XlsxFormatter. Obviously they can process 
+
+
