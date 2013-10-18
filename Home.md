@@ -32,15 +32,13 @@ This query select user's _name, login_ and _email_ for all users created before 
 ## GroovyDataLoader
 This data loader uses groovy to load arbitrary data from anywhere. See example below.
 ```
-return [
-[
+return [[
 'name':'John Doe',
 'login':'jdoe',
 'email':'johndoe@gmail.com'
 ]]
 ```
 As you can see this script returns a list of maps ([] - groovy list, [:] - groovy map). You can write any groovy code but you have to return list of maps. That's the only restriction.
-
 
 # Formatters
 Report formatters: DocFormatter, DocxFormatter, HtmlFormatter, XLSFormatter, XlsxFormatter
