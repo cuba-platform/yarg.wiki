@@ -20,10 +20,14 @@ Data loaders load data which will be inserted into template. There are several t
 
 ## SqlDataLoader
 This data loader load data from SQL-compatible databases. Below you can see an example of query.
-`
-select u.user_name as name, u.user_login as login, u.user_email as email from users u 
+
+```
+select u.user_name as name, u.user_login as login, u.user_email as email
+from users u 
 where u.create_date < ${param1}
-`
+```
+
+This query select user's name, login and email for users which have been created before param1 date.
 
 ## GroovyDataLoader
 
