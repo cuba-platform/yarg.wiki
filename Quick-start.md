@@ -155,6 +155,6 @@ Placeholders which don't lie into tables linked with bands should have band name
 ![overview](/Haulmont/yarg/wiki/pictures/quick-docx/main.png)
 
 If you want to create a table which will be filled by band data, you should link it with certain band.
-To do this you need to create ##band=BandName marker (where BandName is certain band's name) in first cell of table the table.
+To do this you need to create **##band=BandName** marker (where BandName is certain band's name) in first cell of table the table.
 
 ![overview](/Haulmont/yarg/wiki/pictures/quick-docx/table.png)
