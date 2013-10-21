@@ -102,6 +102,7 @@ You can see the [xml] (/Haulmont/yarg/blob/master/core/test/sample/incomes/incom
 
 For next report let's create report directly from java code. The following code uses implementation and builders provided by **Yarg**, but of course you can use your own implementations of necessary interfaces.
 
+### Structure
 ```
 ReportBuilder reportBuilder = new ReportBuilder();
         ReportTemplateBuilder reportTemplateBuilder = new ReportTemplateBuilder()
@@ -142,3 +143,5 @@ ReportBuilder reportBuilder = new ReportBuilder();
         ReportOutputDocument reportOutputDocument = reporting.runReport(
                 new RunParams(report), new FileOutputStream("./result/sample/invoice.docx"));
 ```
+
+### Template
