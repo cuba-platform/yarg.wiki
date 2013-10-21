@@ -55,12 +55,19 @@ Let's create xlsx template
 
 We have to mark certain parts of template as **named regions**. Each band described in xml should have matched named region (names should be equal). 
 Let's create **Header** named region
+
   ![overview](/Haulmont/yarg/wiki/pictures/quick/header.png)
+
 Then **Incomes** named region
+
   ![overview](/Haulmont/yarg/wiki/pictures/quick/incomes.png)
+
 Then **Footer** named region
+
   ![overview](/Haulmont/yarg/wiki/pictures/quick/footer.png)
+
 Finally let's create **Chart** named region
+
   ![overview](/Haulmont/yarg/wiki/pictures/quick/chart.png)
 
 
