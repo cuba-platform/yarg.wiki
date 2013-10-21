@@ -45,3 +45,7 @@ The following xml describes the report structure.
 3. Band tag has 2 attributes: name and orientation (H or V which means **H**orizontally and **V**ertically). Also band contains list of queries and list of inner bands.
 4. Queries tag contains queries for data loading.
 5. Query tag contains 2 attributes: name and type (sql or groovy), and script element which contains script for data loading (obviously).  
+
+We have described report structure. Now we need to create a template.
+
+  
