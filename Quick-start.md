@@ -59,7 +59,7 @@ Region can contain a special placeholders for output fields: **${paramName}**. W
 
 Let's create **Header** named region
 
-  ![overview](/Haulmont/yarg/wiki/pictures/quick/xlsx/header.png)
+  ![overview](/pictures/quick/xlsx/header.png)
 
 Then **Incomes** named region
 
