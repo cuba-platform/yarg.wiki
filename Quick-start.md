@@ -100,6 +100,8 @@ You can see the [xml] (/Haulmont/yarg/blob/master/core/test/sample/incomes/incom
 
 # Docx report
 
+For next report let's create report directly from java code. The following code uses implementation and builders provided by **Yarg**, but of course you can use your own implementations of necessary interfaces.
+
 ```
 ReportBuilder reportBuilder = new ReportBuilder();
         ReportTemplateBuilder reportTemplateBuilder = new ReportTemplateBuilder()
