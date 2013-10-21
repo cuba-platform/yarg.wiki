@@ -54,7 +54,9 @@ Let's create xlsx template
 
   ![overview](/Haulmont/yarg/wiki/pictures/quick/overview.png)
 
-We have to mark certain parts of template as **named regions**. Each band described in xml should have matched named region (names should be equal). 
+We have to mark certain parts of template as **named regions**. Each band described in xml should have matched named region (names should be equal).
+Region can contain a special placeholders for output fields: **${paramName}**. While rendering the document, these placeholders are replaced by certain values from bands. In other words band data is rendered into named region.
+
 Let's create **Header** named region
 
   ![overview](/Haulmont/yarg/wiki/pictures/quick/header.png)
@@ -74,6 +76,72 @@ Finally let's create **Chart** named region
 
 Now data selected in **Incomes** band will be rendered into **Incomes** named region and etc. 
 
+Next, we have to create code which will run the report.
+
+```java
+        Report report = new DefaultXmlReader()
+                .parseXml(readFileToString(new File("./test/sample/incomes/incomes.xml")));
+
+        Reporting reporting = new Reporting();
+        reporting.setFormatterFactory(new DefaultFormatterFactory());
+        reporting.setLoaderFactory(
+                new DefaultLoaderFactory()
+                        .setGroovyDataLoader(new GroovyDataLoader(new DefaultScriptingImpl())));
+
+        ReportOutputDocument reportOutputDocument = reporting.runReport(
+                new RunParams(report), new FileOutputStream("./result/sample/incomes.xlsx"));
+```
+
 Let's run report and see the results.
 
   ![overview](/Haulmont/yarg/wiki/pictures/quick/results.png) 
+
+You can see the [xml] (/Haulmont/yarg/blob/master/core/test/sample/incomes/incomes.xml), [xlsx] (/Haulmont/yarg/blob/master/core/test/sample/incomes/incomes.xlsx) and [java](/Haulmont/yarg/blob/master/core/test/sample/incomes/IncomesTest.java) code in samples folder.
+
+# Docx report
+
+For next report let's create report directly from java code. The following code uses implementation and builders provided by **Yarg**, but of course you can use your own implementations of necessary interfaces.
+
+### Structure
+```
+ReportBuilder reportBuilder = new ReportBuilder();
+        ReportTemplateBuilder reportTemplateBuilder = new ReportTemplateBuilder()
+                .documentPath("./test/sample/invoice/invoice.docx")
+                .documentName("invoice.docx")
+                .outputType(ReportOutputType.docx)
+                .readFileFromPath();
+        reportBuilder.template(reportTemplateBuilder.build());
+        BandBuilder bandBuilder = new BandBuilder();
+        ReportBand main= bandBuilder.name("Main").query("Main", "return [\n" +
+                "                              [\n" +
+                "                               'invoiceNumber':99987,\n" +
+                "                               'client' : 'Google Inc.',\n" +
+                "                               'date' : new Date(),\n" +
+                "                               'addLine1': '1600 Amphitheatre Pkwy',\n" +
+                "                               'addLine2': 'Mountain View, USA',\n" +
+                "                               'addLine3':'CA 94043'\n" +
+                "                            ]]", "groovy").build();
+
+
+        bandBuilder = new BandBuilder();
+        ReportBand items = bandBuilder.name("Items").query("Items", "return [\n" +
+                "                                ['name':'Solar plasma', 'price' : 15000],\n" +
+                "                                ['name':'Flying tables', 'price' : 13000],\n" +
+                "                                ['name':'Black T-shirts', 'price' : 12000]\n" +
+                "                            ]", "groovy").build();
+
+        reportBuilder.band(main);
+        reportBuilder.band(items);
+
+        Report report = reportBuilder.build();
+
+        Reporting reporting = new Reporting();
+        reporting.setFormatterFactory(new DefaultFormatterFactory());
+        reporting.setLoaderFactory(
+                new DefaultLoaderFactory().setGroovyDataLoader(new GroovyDataLoader(new DefaultScriptingImpl())));
+
+        ReportOutputDocument reportOutputDocument = reporting.runReport(
+                new RunParams(report), new FileOutputStream("./result/sample/invoice.docx"));
+```
+
+### Template
