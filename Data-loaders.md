@@ -56,3 +56,8 @@ This report contains 2 report queries which use sql data loader (You can see it 
 This queries contain plain sql script, which though can contain placeholders for external params: **${paramName}**. Also query of nested band can use data of parent band (you can see it in "Item" query which uses **month** field from parent band **Month**).
 
 You can note that all output fields of query are marked with aliases (using as "aliasName"). It's not necessary, but is very useful and recommended to consider, cause some databases (like postgres and hsql) can change case of output fields (in considered case you'd receive **MONTH** instead of **month** field).
+
+### Groovy data loader
+
+Groovy data loader basically allows you to return data by groovy script. The only restriction to groovy script is that it have to return List<Map<String, Object>> structure (`[[:]]` in groovy).
+
