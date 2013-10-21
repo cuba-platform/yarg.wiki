@@ -54,7 +54,9 @@ Let's create xlsx template
 
   ![overview](/Haulmont/yarg/wiki/pictures/quick/overview.png)
 
-We have to mark certain parts of template as **named regions**. Each band described in xml should have matched named region (names should be equal). 
+We have to mark certain parts of template as **named regions**. Each band described in xml should have matched named region (names should be equal).
+Region can contain a special placeholders for output fields: **${paramName}**. While rendering the document, these placeholders are replaced by certain values from bands.
+
 Let's create **Header** named region
 
   ![overview](/Haulmont/yarg/wiki/pictures/quick/header.png)
