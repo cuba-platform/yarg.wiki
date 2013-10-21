@@ -158,3 +158,8 @@ If you want to create a table which will be filled by band data, you should link
 To do this you need to create **##band=BandName** marker (where BandName is certain band's name) in first cell of table the table.
 
 ![overview](/Haulmont/yarg/wiki/pictures/quick-docx/table.png)
+
+Now let's see the results of running this code.
+
+![overview](/Haulmont/yarg/wiki/pictures/quick-docx/results.png)
+
