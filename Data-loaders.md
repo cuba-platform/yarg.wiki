@@ -7,3 +7,47 @@ You can implement any logic in your own data loaders. To register custom data lo
 ### Sql data loader 
 The default implementation is `com.haulmont.yarg.loaders.impl.SqlDataLoader`.
 
+This loader uses sql to extract data for reports. To use it you should set ReportQuery#type to **sql** in xml file or using report builder.
+
+Let's consider following example.
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+
+<report name="report">
+    <templates>
+        <template code="DEFAULT" documentName="breakdown.xls" documentPath="./test/sample/financedetails/breakdown.xls" outputType="xls" outputNamePattern="breakdown.xls"/>
+    </templates>
+    <rootBand name="Root" orientation="H">
+        <bands>
+            <band name="Header" orientation="H"/>
+            <band name="Month" orientation="H">
+                <bands>
+                    <band name="Item" orientation="H">
+                        <queries>
+                            <query name="Item" type="sql">
+                                <script>
+                                    select i.name as "item", i.price as "price" 
+                                      from sold_item i 
+                                      where i.month = ${Month.month}
+                                </script>
+                            </query>
+                        </queries>
+                    </band>
+                </bands>
+                <queries>
+                    <query name="Month" type="sql">
+                        <script>
+                            select i.month as "month", count(name) as "number", sum(price) as "summary" 
+                              from month_batch b, sold_item i 
+                              where i.month = b.month group by i.month
+                        </script>
+                    </query>
+                </queries>
+            </band>
+        </bands>
+        <queries/>
+    </rootBand>
+</report>
+```
+
