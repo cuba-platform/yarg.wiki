@@ -49,4 +49,4 @@ The following xml describes the report structure.
 We have described report structure. Now we need to create a template.
 
 ### Template
-  
+  ![overview](/Haulmont/yarg/wiki/pictures/quick/overview.png)
