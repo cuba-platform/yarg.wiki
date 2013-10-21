@@ -20,7 +20,12 @@ There are 2 ways - create report object directly from java code or use xml descr
                 <queries>
                     <query name="Data_set_1" type="groovy">
                         <script>
-                            return [['month':'Jan', 'profit':10000], ['month': 'Feb', 'profit': 12000], ['month': 'March', 'profit': 15000], ['month': 'Apr', 'profit': 12000]]
+                            return [
+                              ['month':'Jan', 'profit':10000], 
+                              ['month': 'Feb', 'profit': 12000], 
+                              ['month': 'March', 'profit': 15000], 
+                              ['month': 'Apr', 'profit': 12000]
+                            ]
                         </script>
                     </query>
                 </queries>
