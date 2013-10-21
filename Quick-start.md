@@ -59,7 +59,7 @@ Region can contain a special placeholders for output fields: **${paramName}**. W
 
 Let's create **Header** named region
 
-  ![overview](/Haulmont/yarg/wiki/pictures/quick/xlsx/header.png)
+  ![overview](/Haulmont/yarg/wiki/pictures/quick-xlsx/header.png)
 
 Then **Incomes** named region
 
@@ -67,11 +67,11 @@ Then **Incomes** named region
 
 Then **Footer** named region
 
-  ![overview](/Haulmont/yarg/wiki/pictures/quick/xlsx/footer.png)
+  ![overview](/Haulmont/yarg/wiki/pictures/quick-xlsx/footer.png)
 
 Finally let's create **Chart** named region
 
-  ![overview](/Haulmont/yarg/wiki/pictures/quick/xlsx/chart.png)
+  ![overview](/Haulmont/yarg/wiki/pictures/quick-xlsx/chart.png)
 
 
 Now data selected in **Incomes** band will be rendered into **Incomes** named region and etc. 
@@ -94,7 +94,7 @@ Next, we have to create code which will run the report.
 
 Let's run report and see the results.
 
-  ![overview](/Haulmont/yarg/wiki/pictures/quick/xlsx/results.png) 
+  ![overview](/Haulmont/yarg/wiki/pictures/quick-xlsx/results.png) 
 
 You can see the [xml] (/Haulmont/yarg/blob/master/core/test/sample/incomes/incomes.xml), [xlsx] (/Haulmont/yarg/blob/master/core/test/sample/incomes/incomes.xlsx) and [java](/Haulmont/yarg/blob/master/core/test/sample/incomes/IncomesTest.java) code in samples folder.
 
