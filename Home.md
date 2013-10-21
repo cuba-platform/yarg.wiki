@@ -47,4 +47,8 @@ As you can see this script returns a list of maps ([] - groovy list, [:] - groov
 
 #Samples
 
-[IncomesTest](/Haulmont/yarg/blob/master/core/test/sample/IncomesTest.java)
+[Incomes](/Haulmont/yarg/blob/master/core/test/sample/incomes/IncomesTest.java)
+
+[Invoice](/Haulmont/yarg/blob/master/core/test/sample/invoice/InvoiceTest.java)
+
+[Breakdown](/Haulmont/yarg/blob/master/core/test/sample/financedetails/BreakdownTest.java)
