@@ -145,3 +145,5 @@ ReportBuilder reportBuilder = new ReportBuilder();
 ```
 
 ### Template
+
+![overview](/Haulmont/yarg/wiki/pictures/quick-docx/overview.png) 
