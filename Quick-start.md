@@ -146,4 +146,9 @@ ReportBuilder reportBuilder = new ReportBuilder();
 
 ### Template
 
+Let's create a docx template, containing placeholders and 1 table.
 ![overview](/Haulmont/yarg/wiki/pictures/quick-docx/overview.png) 
+
+![overview](/Haulmont/yarg/wiki/pictures/quick-docx/main.png)
+
+![overview](/Haulmont/yarg/wiki/pictures/quick-docx/table.png)
