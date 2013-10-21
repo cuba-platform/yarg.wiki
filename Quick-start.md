@@ -79,13 +79,17 @@ Now data selected in **Incomes** band will be rendered into **Incomes** named re
 Next, we have to create code which will run the report.
 
 ```java
-Report report = new DefaultXmlReader().parseXml(FileUtils.readFileToString(new File("./test/sample/incomes/incomes.xml")));
+        Report report = new DefaultXmlReader()
+                .parseXml(readFileToString(new File("./test/sample/incomes/incomes.xml")));
 
         Reporting reporting = new Reporting();
         reporting.setFormatterFactory(new DefaultFormatterFactory());
-        reporting.setLoaderFactory(new DefaultLoaderFactory().setGroovyDataLoader(new GroovyDataLoader(new DefaultScriptingImpl())));
+        reporting.setLoaderFactory(
+                new DefaultLoaderFactory()
+                        .setGroovyDataLoader(new GroovyDataLoader(new DefaultScriptingImpl())));
 
-        ReportOutputDocument reportOutputDocument = reporting.runReport(new RunParams(report), new FileOutputStream("./result/sample/incomes.xlsx"));
+        ReportOutputDocument reportOutputDocument = reporting.runReport(
+                new RunParams(report), new FileOutputStream("./result/sample/incomes.xlsx"));
 ```
 
 Let's run report and see the results.
