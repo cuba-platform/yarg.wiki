@@ -79,4 +79,4 @@ Let's run report and see the results.
   ![overview](/Haulmont/yarg/wiki/pictures/quick/results.png) 
 
 You can see the sources xml, xlsx and java code which runs report in 
-[Incomes] /Haulmont/yarg/core/test/sample/incomes
+![Incomes] /Haulmont/yarg/core/test/sample/incomes
