@@ -41,4 +41,6 @@ The following xml describes the report structure.
 ```
 
 1. Templates tag describes set of report template, usually report has 1 template and this example as well. You need to set documentName, documentPath, outputType and outputNamePattern.
-2. Root band tag describes root of bands hierarchy. Root band
+2. Root band tag describes root of bands hierarchy. Each report should have one root band. Root band contains another bands which can load data.
+3. Queries tag contains queries for data loading.
+4. Query tag contains 2 attributes: name and type (sql or groovy), and script element which contains script for data loading (obviously).  
