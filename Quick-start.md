@@ -52,26 +52,26 @@ We have described report structure. Now we need to create a template.
 
 Let's create xlsx template
 
-  ![overview](/Haulmont/yarg/wiki/pictures/quick/overview.png)
+  ![overview](/Haulmont/yarg/wiki/pictures/quick/xlsx/overview.png)
 
 We have to mark certain parts of template as **named regions**. Each band described in xml should have matched named region (names should be equal).
 Region can contain a special placeholders for output fields: **${paramName}**. While rendering the document, these placeholders are replaced by certain values from bands. In other words band data is rendered into named region.
 
 Let's create **Header** named region
 
-  ![overview](/Haulmont/yarg/wiki/pictures/quick/header.png)
+  ![overview](/Haulmont/yarg/wiki/pictures/quick/xlsx/header.png)
 
 Then **Incomes** named region
 
-  ![overview](/Haulmont/yarg/wiki/pictures/quick/incomes.png)
+  ![overview](/Haulmont/yarg/wiki/pictures/quick/xlsx/incomes.png)
 
 Then **Footer** named region
 
-  ![overview](/Haulmont/yarg/wiki/pictures/quick/footer.png)
+  ![overview](/Haulmont/yarg/wiki/pictures/quick/xlsx/footer.png)
 
 Finally let's create **Chart** named region
 
-  ![overview](/Haulmont/yarg/wiki/pictures/quick/chart.png)
+  ![overview](/Haulmont/yarg/wiki/pictures/quick/xlsx/chart.png)
 
 
 Now data selected in **Incomes** band will be rendered into **Incomes** named region and etc. 
@@ -94,7 +94,7 @@ Next, we have to create code which will run the report.
 
 Let's run report and see the results.
 
-  ![overview](/Haulmont/yarg/wiki/pictures/quick/results.png) 
+  ![overview](/Haulmont/yarg/wiki/pictures/quick/xlsx/results.png) 
 
 You can see the [xml] (/Haulmont/yarg/blob/master/core/test/sample/incomes/incomes.xml), [xlsx] (/Haulmont/yarg/blob/master/core/test/sample/incomes/incomes.xlsx) and [java](/Haulmont/yarg/blob/master/core/test/sample/incomes/IncomesTest.java) code in samples folder.
 
