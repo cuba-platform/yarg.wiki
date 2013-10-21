@@ -52,14 +52,14 @@ We have described report structure. Now we need to create a template.
 
 Let's create xlsx template
 
-  ![overview](pictures/quick/xlsx/overview.png)
+  ![overview](/Haulmont/yarg/wiki/pictures/quick/xlsx/overview.png)
 
 We have to mark certain parts of template as **named regions**. Each band described in xml should have matched named region (names should be equal).
 Region can contain a special placeholders for output fields: **${paramName}**. While rendering the document, these placeholders are replaced by certain values from bands. In other words band data is rendered into named region.
 
 Let's create **Header** named region
 
-  ![overview](/pictures/quick/xlsx/header.png)
+  ![overview](/Haulmont/yarg/wiki/pictures/quick/xlsx/header.png)
 
 Then **Incomes** named region
 
