@@ -55,7 +55,7 @@ Let's create xlsx template
   ![overview](/Haulmont/yarg/wiki/pictures/quick-xlsx/overview.png)
 
 We have to mark certain parts of template as **named regions**. Each band described in xml should have matched named region (names should be equal).
-Region can contain a special placeholders for output fields: **${paramName}**. While rendering the document, these placeholders are replaced by certain values from bands. In other words band data is rendered into named region.
+Region can contain a special placeholders for output fields: **${fieldName}**. While rendering the document, these placeholders are replaced by certain values from bands. In other words band data is rendered into named region.
 
 Let's create **Header** named region
 
@@ -147,8 +147,14 @@ ReportBuilder reportBuilder = new ReportBuilder();
 ### Template
 
 Let's create a docx template, containing placeholders and 1 table.
+
 ![overview](/Haulmont/yarg/wiki/pictures/quick-docx/overview.png) 
 
+Placeholders which don't lie into tables linked with bands should have band name before field name: **${BandName.fieldName}**
+
 ![overview](/Haulmont/yarg/wiki/pictures/quick-docx/main.png)
+
+If you want to create a table which will be filled by band data, you should link it with certain band.
+To do this you need to create ##band=BandName marker (where BandName is certain band's name) in first cell of table the table.
 
 ![overview](/Haulmont/yarg/wiki/pictures/quick-docx/table.png)
