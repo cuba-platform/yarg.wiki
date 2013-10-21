@@ -78,5 +78,4 @@ Let's run report and see the results.
 
   ![overview](/Haulmont/yarg/wiki/pictures/quick/results.png) 
 
-You can also see the [xml] (/Haulmont/yarg/blob/master/core/test/sample/incomes/IncomesTest.java), [xlsx] (/Haulmont/yarg/blob/master/core/test/sample/incomes/IncomesTest.java) and [java](/Haulmont/yarg/blob/master/core/test/sample/incomes/IncomesTest.java) code which runs report.
-
+You can also see the [xml] (/Haulmont/yarg/blob/master/core/test/sample/incomes/incomes.xml), [xlsx] (/Haulmont/yarg/blob/master/core/test/sample/incomes/incomes.xlsx) and [java](/Haulmont/yarg/blob/master/core/test/sample/incomes/IncomesTest.java) code which runs report.
