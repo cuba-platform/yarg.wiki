@@ -52,3 +52,5 @@ Let's consider following example.
 ```
 
 This report contains 2 report queries which use sql data loader (You can see it in query element's attribute **type**). 
+
+This queries contain plain sql script, which though can contain placeholders for external params: **${paramName}**. Also query of nested band can use data of parent band (you can see it in "Item" query which uses **month** field from parent band **Month**).
