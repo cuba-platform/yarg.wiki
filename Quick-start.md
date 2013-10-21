@@ -6,12 +6,14 @@ First of all we have to describe report structure: how to load data, how to stru
 
 There are 2 ways - create report object directly from java code or use xml descriptor. Let's consider the way with xml here and direct creation in next example.
 
+The following xml describes the report structure.
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 
 <report name="report">
     <templates>
-        <template code="DEFAULT" documentName="incomes.xlsx" documentPath="./test/sample/incomes/incomes.xlsx" outputType="xls" outputNamePattern="incomes.xlsx"/>
+        <template code="DEFAULT" documentName="incomes.xlsx" documentPath="./test/sample/incomes/incomes.xlsx" outputType="xlsx" outputNamePattern="incomes.xlsx"/>
     </templates>
     <rootBand name="Root" orientation="H">
         <bands>
@@ -37,3 +39,6 @@ There are 2 ways - create report object directly from java code or use xml descr
     </rootBand>
 </report>
 ```
+
+1. Templates tag describes set of report template, usually report has 1 template and this example as well. You need to set documentName, documentPath, outputType and outputNamePattern.
+2. Root band tag describes root of bands hierarchy. Root band
