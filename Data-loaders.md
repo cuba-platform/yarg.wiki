@@ -36,7 +36,7 @@ Let's consider following example.
                     </band>
                 </bands>
                 <queries>
-                    <query name="Month" type="sql">
+                    <query name="Month" **type="sql"**>
                         <script>
                             select i.month as "month", count(name) as "number", sum(price) as "summary" 
                               from month_batch b, sold_item i 
@@ -51,3 +51,4 @@ Let's consider following example.
 </report>
 ```
 
+This report contains 2 report queries which use sql data loader.
