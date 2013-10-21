@@ -5,6 +5,7 @@ First of all we have to describe report structure: how to load data, how to stru
 
 There are 2 ways - create report object directly from java code or use xml descriptor. Let's consider the way with xml here and direct creation in next example.
 
+### Structure
 The following xml describes the report structure.
 
 ```xml
@@ -47,4 +48,5 @@ The following xml describes the report structure.
 
 We have described report structure. Now we need to create a template.
 
+### Template
   
