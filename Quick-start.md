@@ -74,4 +74,6 @@ Finally let's create **Chart** named region
 
 Now data selected in **Incomes** band will be rendered into **Incomes** named region and etc. 
 
- 
+Let's run report and see the results.
+
+  ![overview](/Haulmont/yarg/wiki/pictures/quick/results.png) 
