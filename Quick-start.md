@@ -1,4 +1,4 @@
-This page describes how to create a report fast. It only considers 2 type of templates (xlsx and docx), cause doc and xls are almost similar. 
+This page describes how you can quickly create a report. It only considers 2 types of templates (xlsx and docx), cause doc and xls are almost similar. 
 # Xlsx report
 
 First of all we have to describe report structure: how to load data, how to structurize it and how to render to template.
