@@ -51,6 +51,7 @@ We have described report structure. Now we need to create a template.
 ### Template 
 
 Let's create xlsx template
+
   ![overview](/Haulmont/yarg/wiki/pictures/quick/overview.png)
 
 We have to mark certain parts of template as **named regions**. Each band described in xml should have matched named region (names should be equal). 
@@ -70,5 +71,7 @@ Finally let's create **Chart** named region
 
   ![overview](/Haulmont/yarg/wiki/pictures/quick/chart.png)
 
+
+Now data selected in **Incomes** band will be rendered into **Incomes** named region and etc. 
 
  
