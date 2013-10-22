@@ -15,7 +15,7 @@ Report is an object constructed from several parts.
 * ReportTemplates are documents (doc,docx,xls,xlsx,html) with special markup. 
 * ReportFieldFormats convert loaded data into apropriate format (date format, decimal format, etc).
 
-**TODO add picture** 
+[See more about data structure](/Haulmont/yarg/wiki/Structure)
 
 # Data loaders
 Data loaders load data which will be inserted into template. There are several types of loaders provided by **Yarg** by default.
