@@ -40,8 +40,6 @@ return [[
 'email':'johndoe@gmail.com'
 ]]
 ```
-As you can see this script returns a list of maps ([] - groovy list, [:] - groovy map). You can write any groovy code but you have to return list of maps. That's the only restriction.
-
 [See more about data loaders](/Haulmont/yarg/wiki/Data-loaders)
 
 # Formatters
