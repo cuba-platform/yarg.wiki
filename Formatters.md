@@ -12,7 +12,9 @@ There are several requirements for template
 2. Vice versa, each part of sheet you want to show should be a band in report (at least an empty band).
 3. Named range should contain placeholders (**${fieldName}**), describing which data should be loaded there.
 
-Also, you can use formulas and charts. They should be placed inside some named region linked with band.
+As you know from Structure bands can be horizontally and vertically oriented. If band is horizontal - suitable named region will grow downward, vertical will grow to the rightside.
+
+
 
 [The quick start guide] (/Haulmont/yarg/wiki/Quick-start#xlsx-report) contains a simple example of report creation.
 
