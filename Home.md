@@ -47,7 +47,7 @@ return [[
 
 Template files contain special placeholders determining the data to put onto theirs place. Placeholders can has following forms **${fieldName}**, **${BandName.fieldName}**
 
-[See more about data loaders](/Haulmont/yarg/wiki/Formatters)
+[See more about formatters](/Haulmont/yarg/wiki/Formatters)
 
 ## Note
 **DocFormatter uses OpenOffice API to create reports. If you need to deal with doc or odt templates - you have to install OpenOffice or LibreOffice and set connection url in Yarg properties. Will be described better below.**
