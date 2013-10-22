@@ -53,11 +53,20 @@ Let's consider following example.
 
 This report contains 2 report queries which use sql data loader (You can see it in query element's attribute **type**). 
 
-This queries contain plain sql script, which though can contain placeholders for external params: **${paramName}**. Also query of nested band can use data of parent band (you can see it in "Item" query which uses **month** field from parent band **Month**).
+This queries contain plain sql script, which though can contain placeholders for external params: **${paramName}**. Also query of nested band can use data of parent band (you can see it in "Item" query which uses **month** field from parent band **Month** (**${Month.month}**)).
 
 You can note that all output fields of query are marked with aliases (using as "aliasName"). It's not necessary, but is very useful and recommended to consider, cause some databases (like postgres and hsql) can change case of output fields (in considered case you'd receive **MONTH** instead of **month** field).
 
 ### Groovy data loader
 
-Groovy data loader basically allows you to return data by groovy script. The only restriction to groovy script is that it have to return `List<Map<String, Object>>` structure ( ```[['fieldName': 'fieldValue']]``` in groovy).
+Groovy data loader basically allows you to return data by groovy script. The only restriction to groovy script is that it have to return `List<Map<String, Object>>`.
+
+All report parameters are accessible in script through **params** input parameter.
+```groovy
+    return [['field1':1, 'field2': 1 + params['someParameter']]]
+```
+Parent band is also accessible in script as **parentBand** input parameter. It's an object of`com.haulmont.yarg.structure.BandData` class.
+
+Current report query is also passed to script as **reportQuery** input parameter. Its interface is `com.haulmont.yarg.structure.ReportQuery`. 
+
 
