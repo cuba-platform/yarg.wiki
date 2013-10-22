@@ -69,4 +69,4 @@ Parent band is also accessible in script as **parentBand** input parameter. It's
 
 Current report query is also passed to script as **reportQuery** input parameter. Its interface is `com.haulmont.yarg.structure.ReportQuery`. 
 
-
+### TODO howto create and use custom data loader
