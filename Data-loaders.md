@@ -59,5 +59,5 @@ You can note that all output fields of query are marked with aliases (using as "
 
 ### Groovy data loader
 
-Groovy data loader basically allows you to return data by groovy script. The only restriction to groovy script is that it have to return `List<Map<String, Object>>` structure ( `[[:]]` in groovy).
+Groovy data loader basically allows you to return data by groovy script. The only restriction to groovy script is that it have to return `List<Map<String, Object>>` structure ( `[['fieldName': 'fieldValue']]` in groovy).
 
