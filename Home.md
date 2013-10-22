@@ -49,9 +49,6 @@ Template files contain special placeholders determining the data to put onto the
 
 [See more about formatters](/Haulmont/yarg/wiki/Formatters)
 
-## Note
-**DocFormatter uses OpenOffice API to create reports. If you need to deal with doc or odt templates - you have to install OpenOffice or LibreOffice and set connection url in Yarg properties. Will be described better below.**
-
 #Samples
 
 [Incomes](/Haulmont/yarg/blob/master/core/test/sample/incomes/IncomesTest.java)
