@@ -63,7 +63,7 @@ Let's create **Header** named region
 
 Then **Incomes** named region
 
-  ![overview](/Haulmont/yarg/wiki/pictures/quick/xlsx/incomes.png)
+  ![overview](/Haulmont/yarg/wiki/pictures/quick-xlsx/incomes.png)
 
 Then **Footer** named region
 
