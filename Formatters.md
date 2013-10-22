@@ -14,6 +14,8 @@ There are several requirements for template
 
 Also, you can use formulas and charts. They should be placed inside some named region linked with band.
 
+[The quick start guide] (/Haulmont/yarg/wiki/Quick-start#xlsx-report) contains a simple example of report creation.
+
 # Docx formatter
 
 # Xls formatter
