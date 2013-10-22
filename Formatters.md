@@ -6,10 +6,11 @@ By default, **Yarg** provide several types of formatters.
 This formatter can process xlsx template files. 
 
 There are several requirements for template
-1) Template should contain **named regions** for each of loaded bands.
+
+1. Template should contain **named regions** for each of loaded bands.
  For instance, report has 2 bands - Header and Data. This means that template also should has Header and Data **named ranges**.
-2) Vice versa, each part of sheet you want to show should be a band in report (at least an empty band).
-3) Named range should contain placeholders (**${fieldName}**), describing which data should be loaded there.
+2. Vice versa, each part of sheet you want to show should be a band in report (at least an empty band).
+3. Named range should contain placeholders (**${fieldName}**), describing which data should be loaded there.
 
 
 
