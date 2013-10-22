@@ -12,7 +12,7 @@ There are several requirements for template
 2. Vice versa, each part of sheet you want to show should be a band in report (at least an empty band).
 3. Named range should contain placeholders (**${fieldName}**), describing which data should be loaded there.
 
-
+Also, you can use formulas and charts. They should be placed inside some named region linked with band.
 
 # Docx formatter
 
