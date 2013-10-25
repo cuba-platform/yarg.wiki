@@ -18,8 +18,8 @@ Let's consider following class diagram which describe well the structure of any 
 ### Query
 
 1. Query has name (String).
-2. Query has script (String).
-3. Query has a loader type (sql, groovy, etc...) (String).
+2. Query has script (String). Script is contains sql or groovy or smth else.
+3. Query has a loader type (sql, groovy, etc...) (String). `com.haulmont.yarg.loaders.factory.ReportLoaderFactory`  defines supported loaders.
 
 ### Template
 1. Template has code (String).
@@ -38,5 +38,4 @@ Let's consider following class diagram which describe well the structure of any 
 2. Parameter has alias.
 3. Parameter can be required.
 4. Parameter declares java class which its value should has.
-
 
