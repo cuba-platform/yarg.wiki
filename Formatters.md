@@ -14,11 +14,15 @@ There are several requirements for template
 
 As you know from Structure bands can be horizontally and vertically oriented. If band is horizontal - suitable named region will grow downward, vertical will grow rightward.
 
-
-
 [The quick start guide] (/Haulmont/yarg/wiki/Quick-start#xlsx-report) contains a simple example of report creation.
 
 # Docx formatter
+
+This formatter can process docx template files.
+
+Docx formatter basically replaces following aliases **${<span style="color:#FF0000">BandName</span>.fieldName}** with value from suitable band.
+
+Docx template supports 
 
 # Xls formatter
 
