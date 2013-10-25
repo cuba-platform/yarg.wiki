@@ -55,8 +55,7 @@ factory.setOfficeIntegration(officeIntegration);
 ```
 
 3. If you use **Yarg** from console - you should fill office path and ports in properties file
-
-```
+```java
 cuba.reporting.openoffice.path=/usr/lib/openoffice/program
 cuba.reporting.openoffice.ports=8100,8101
 ```
