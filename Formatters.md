@@ -28,7 +28,7 @@ Docx template also supports growing tables. To link table with some band you sho
 
 # Xls formatter
 
-Xls formatter has the similar abilities and requirements with [xlsx formatter] (/Haulmont/yarg/wiki/Formatters#xlsx-formatter). 
+Xls formatter has the similar abilities and requirements with [xlsx formatter] (/Haulmont/yarg/wiki/Formatters#xlsx-formatter). The only difference is that xls formatter can not process charts.
 
 # Doc formatter
 
