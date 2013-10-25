@@ -1,3 +1,12 @@
 Let's consider following class diagram which describe well the structure of any **Yarg** report.
 
 ![uml](/Haulmont/yarg/wiki/pictures/structure/uml.png)
+
+1. Report contains link to root band. Bands are organized in tree structure, so each band can contain set of other bands, and also link to parent band.
+
+2. Report contains list of templates. Template can be a file of necessary format (xlsx, docx, etc...) or it can be custom, which means that you have to write rendering class or script.
+
+3. Report contains list of field formats, which describe custom formats for certain fields.
+
+4. Report contains list of parameters. These are parameters used for data loading and document rendering.
+
