@@ -20,7 +20,7 @@ As you know from Structure bands can be horizontally and vertically oriented. If
 
 This formatter can process docx template files.
 
-Docx formatter basically replaces following aliases **${<span style="color:#FF0000">BandName</span>.fieldName}** with value from suitable band.
+Docx formatter basically replaces following aliases **${[(style=color: #FF0000, BandName)]].fieldName}** with value from suitable band.
 
 Docx template supports 
 
