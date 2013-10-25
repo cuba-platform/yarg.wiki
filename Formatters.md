@@ -61,4 +61,6 @@ factory.setOfficeIntegration(officeIntegration);
 cuba.reporting.openoffice.path=/usr/lib/openoffice/program
 cuba.reporting.openoffice.ports=8100,8101
 ```
+
+
 # Html formatter
