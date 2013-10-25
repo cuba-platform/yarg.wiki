@@ -49,7 +49,7 @@ OfficeIntegrationAPI officeIntegration = new OfficeIntegration('/usr/lib/openoff
 DocFormatter docFormatter = new DocFormatter(factoryInput, officeIntegration);
 ```
 
-2. If you use `com.haulmont.yarg.formatters.factory.DefaultFormatterFactory`, you can pass `com.haulmont.yarg.formatters.impl.doc.connector.OfficeIntegrationAPI` implementation to `com.haulmont.yarg.formatters.factory.DefaultFormatterFactory#setOfficeIntegration` method of the factory.
+2. If you use `com.haulmont.yarg.formatters.factory.DefaultFormatterFactory`, you can set officeIntegration  to the factory.
 
 Example:
 ```java
