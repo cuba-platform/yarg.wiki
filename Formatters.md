@@ -14,6 +14,8 @@ There are several requirements for template
 
 As you know from Structure bands can be horizontally and vertically oriented. If band is horizontal - suitable named region will grow downward, vertical will grow rightward.
 
+Xlsx formatter supports formulas and charts. All formulas and charts should be placed in named ranges linked with bands.
+
 [The quick start guide] (/Haulmont/yarg/wiki/Quick-start#xlsx-report) contains a simple example of report creation.
 
 # Docx formatter
