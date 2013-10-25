@@ -34,7 +34,21 @@ Xls formatter has the similar abilities and requirements with [xlsx formatter] (
 
 Doc formatter has the similar abilities and requirements with [docx formatter] (/Haulmont/yarg/wiki/Formatters#docx-formatter). 
 
-## Note
-**DocFormatter uses OpenOffice API to create reports. If you need to deal with doc or odt templates - you have to install OpenOffice or LibreOffice and set connection url in Yarg properties. Will be described better below.**
+## Attention
+**DocFormatter uses OpenOffice API to create reports. If you need to deal with doc or odt templates - you have to install OpenOffice or LibreOffice**
+
+## How to integrate
+
+There are several ways to setup integration with Open Office in Yarg.
+1. Pass `com.haulmont.yarg.formatters.impl.doc.connector.OfficeIntegrationAPI` implementation to doc formatter's construnctor.
+
+Example:
+```java
+OfficeIntegrationAPI officeIntegration = new OfficeIntegration('/usr/lib/openoffice/program', 8100, 8101)
+DocFormatter docFormatter = new DocFormatter(factoryInput, officeIntegration);
+```
+
+2. If you use `com.haulmont.yarg.formatters.factory.DefaultFormatterFactory` implementation of 
+`com.haulmont.yarg.formatters.factory.ReportFormatterFactory`, you can pass `com.haulmont.yarg.formatters.impl.doc.connector.OfficeIntegrationAPI` implementation to `com.haulmont.yarg.formatters.factory.DefaultFormatterFactory#setOfficeIntegration` method of factory.
 
 # Html formatter
