@@ -13,14 +13,30 @@ Let's consider following class diagram which describe well the structure of any 
 1. Band contains link to parent band (Root band doesn't have parent).
 2. Band contains list of children bands.
 3. Band contains list of queries which describe how to load data for certain band.
-4. Band has name
+4. Band has name.
 
 ### Query
 
-1. Query has name (String)
-2. Query has script (String)
-3. Query has a loader type (sql, groovy, etc...) (String)
+1. Query has name (String).
+2. Query has script (String).
+3. Query has a loader type (sql, groovy, etc...) (String).
 
 ### Template
-1. Template has code (String)
-2. Template has document name (String)
+1. Template has code (String).
+2. Template has document name (String).
+3. Template has document content which is basically binary template file data.
+4. Template has output type (String).
+5. Tempalte has output name pattern (String) .
+6. Template can be custom. If it's custom - customReport class should be returned by getCustomReport().
+
+### Field format
+1. Format has name (String).
+2. Format has format description (String).
+
+###Parameter
+1. Parameter has name.
+2. Parameter has alias.
+3. Parameter can be required.
+4. Parameter declares java class which its value should has.
+
+
