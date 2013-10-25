@@ -7,6 +7,11 @@ This library has been developed to simplify reports generation. Basically it all
 
 [See the quick start](/Haulmont/yarg/wiki/Quick-start)
 
+# How to build
+
+The only thing you need to build **Yarg** is installed [Gradle 1+] (http://www.gradle.org/). 
+When you install it just run `g1 assemble` in folder containing build.gradle file.
+
 # Data structure
 Report is an object constructed from several parts.
 * ReportParameters are basically user defined parameters for data loading and report generation.
