@@ -48,7 +48,13 @@ OfficeIntegrationAPI officeIntegration = new OfficeIntegration('/usr/lib/openoff
 DocFormatter docFormatter = new DocFormatter(factoryInput, officeIntegration);
 ```
 
-2. If you use `com.haulmont.yarg.formatters.factory.DefaultFormatterFactory` implementation of 
-`com.haulmont.yarg.formatters.factory.ReportFormatterFactory`, you can pass `com.haulmont.yarg.formatters.impl.doc.connector.OfficeIntegrationAPI` implementation to `com.haulmont.yarg.formatters.factory.DefaultFormatterFactory#setOfficeIntegration` method of factory.
+2. If you use `com.haulmont.yarg.formatters.factory.DefaultFormatterFactory`, you can pass `com.haulmont.yarg.formatters.impl.doc.connector.OfficeIntegrationAPI` implementation to `com.haulmont.yarg.formatters.factory.DefaultFormatterFactory#setOfficeIntegration` method of the factory.
+
+Example:
+```java
+OfficeIntegrationAPI officeIntegration = new OfficeIntegration('/usr/lib/openoffice/program', 8100, 8101)
+DefaultFormatterFactory factory = new DefaultFormatterFactory();
+factory.setOfficeIntegration(officeIntegration );
+```
 
 # Html formatter
