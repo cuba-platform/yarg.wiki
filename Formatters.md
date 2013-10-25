@@ -40,6 +40,7 @@ Doc formatter has the similar abilities and requirements with [docx formatter] (
 ## How to integrate
 
 There are several ways to setup integration with Open Office in Yarg.
+
 1. Pass `com.haulmont.yarg.formatters.impl.doc.connector.OfficeIntegrationAPI` implementation to doc formatter's construnctor.
 
 Example:
