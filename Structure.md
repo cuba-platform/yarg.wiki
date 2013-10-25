@@ -1,0 +1,1 @@
+![uml](/Haulmont/yarg/wiki/pictures/structure/uml.png)
