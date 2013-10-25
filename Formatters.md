@@ -30,6 +30,8 @@ Docx template also supports growing tables. To link table with some band you sho
 
 # Doc formatter
 
+Doc formatter has the similarabilities and requirements with docx formatter.
+
 ## Note
 **DocFormatter uses OpenOffice API to create reports. If you need to deal with doc or odt templates - you have to install OpenOffice or LibreOffice and set connection url in Yarg properties. Will be described better below.**
 
