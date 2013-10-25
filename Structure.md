@@ -22,12 +22,12 @@ Let's consider following class diagram which describe well the structure of any 
 3. Query has a loader type (sql, groovy, etc...) (String). `com.haulmont.yarg.loaders.factory.ReportLoaderFactory`  defines supported loaders.
 
 ### Template
-1. Template has code (String).
+1. Template has code (String). Code is used to create report using certain template.
 2. Template has document name (String).
 3. Template has document content which is basically binary template file data.
-4. Template has output type (String).
-5. Tempalte has output name pattern (String) .
-6. Template can be custom. If it's custom - customReport class should be returned by getCustomReport().
+4. Template has output type (String). `com.haulmont.yarg.formatters.factory.ReportFormatterFactory` defines supported formats.
+5. Tempalte has output name pattern (String). It should be used if your report output name should depend on band data.
+6. Template can be custom. If it's custom - customReport class should be returned by getCustomReport(). This class should implement `com.haulmont.yarg.formatters.CustomReport`.
 
 ### Field format
 1. Format has name (String).
@@ -38,4 +38,3 @@ Let's consider following class diagram which describe well the structure of any 
 2. Parameter has alias.
 3. Parameter can be required.
 4. Parameter declares java class which its value should has.
-
