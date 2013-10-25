@@ -43,13 +43,13 @@ There are several ways to setup integration with Open Office in Yarg.
 
 1. Pass `com.haulmont.yarg.formatters.impl.doc.connector.OfficeIntegrationAPI` implementation to doc formatter's construnctor.
 ```java
-OfficeIntegrationAPI officeIntegration = new OfficeIntegration('/usr/lib/openoffice/program', 8100, 8101)
+OfficeIntegrationAPI officeIntegration = new OfficeIntegration("/usr/lib/openoffice/program", 8100, 8101)
 DocFormatter docFormatter = new DocFormatter(factoryInput, officeIntegration);
 ```
 
 2. If you use `com.haulmont.yarg.formatters.factory.DefaultFormatterFactory`, you can set officeIntegration  to the factory.
 ```java
-OfficeIntegrationAPI officeIntegration = new OfficeIntegration('/usr/lib/openoffice/program', 8100, 8101)
+OfficeIntegrationAPI officeIntegration = new OfficeIntegration("/usr/lib/openoffice/program", 8100, 8101)
 DefaultFormatterFactory factory = new DefaultFormatterFactory();
 factory.setOfficeIntegration(officeIntegration );
 ```
