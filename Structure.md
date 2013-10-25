@@ -30,8 +30,8 @@ Let's consider following class diagram which describe well the structure of any 
 6. Template can be custom. If it's custom - customReport class should be returned by getCustomReport(). This class should implement `com.haulmont.yarg.formatters.CustomReport`.
 
 ### Field format
-1. Format has name (String).
-2. Format has format description (String).
+1. Format has name (String). The name should consist of band name and output field name, which needs to be formatted. **BandName.fieldName**
+2. Format has format description (String). It might be a standard java format strings (as `##,##` or `dd-MM-yyyy`)
 
 ###Parameter
 1. Parameter has name.
