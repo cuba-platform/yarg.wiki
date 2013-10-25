@@ -51,7 +51,13 @@ DocFormatter docFormatter = new DocFormatter(factoryInput, officeIntegration);
 ```java
 OfficeIntegrationAPI officeIntegration = new OfficeIntegration("/usr/lib/openoffice/program", 8100, 8101)
 DefaultFormatterFactory factory = new DefaultFormatterFactory();
-factory.setOfficeIntegration(officeIntegration );
+factory.setOfficeIntegration(officeIntegration);
 ```
 
+3. If you use **Yarg** from console - you should fill office path and ports in properties file
+
+```
+cuba.reporting.openoffice.path=/usr/lib/openoffice/program
+cuba.reporting.openoffice.ports=8100,8101
+```
 # Html formatter
