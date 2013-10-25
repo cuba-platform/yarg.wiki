@@ -17,6 +17,10 @@ Let's consider following class diagram which describe well the structure of any 
 
 ### Query
 
-1. Query has name
-2. Query has script
-3. Query has a loader type (sql, groovy, etc...)
+1. Query has name (String)
+2. Query has script (String)
+3. Query has a loader type (sql, groovy, etc...) (String)
+
+### Template
+1. Template has code (String)
+2. Template has document name (String)
