@@ -1,4 +1,4 @@
-When band data is loaded and structurized, we need to describe how to create resulting document. **Yarg** introduces and abstraction named `com.haulmont.yarg.formatters.ReportFormatter`, which is a simple description of class that can create some binary document. You can implement any logic in your own formatters. Also you can extend com.haulmont.yarg.formatters.impl.AbstractFormatter class, which contains many usable features for formatters. 
+When band data is loaded and structurized, we need to describe how to create resulting document. **Yarg** introduces and abstraction named `com.haulmont.yarg.formatters.ReportFormatter`, which is a simple description of class that can create some binary document. You can implement any logic in your own formatters. Also you can extend ёcom.haulmont.yarg.formatters.impl.AbstractFormatterё class, which contains many usable features for formatters. 
 
 By default, **Yarg** provide several types of formatters.
 
