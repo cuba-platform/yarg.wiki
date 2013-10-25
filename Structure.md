@@ -13,3 +13,10 @@ Let's consider following class diagram which describe well the structure of any 
 1. Band contains link to parent band (Root band doesn't have parent).
 2. Band contains list of children bands.
 3. Band contains list of queries which describe how to load data for certain band.
+4. Band has name
+
+### Query
+
+1. Query has name
+2. Query has script
+3. Query has a loader type (sql, groovy, etc...)
