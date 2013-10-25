@@ -35,6 +35,6 @@ Let's consider following class diagram which describe well the structure of any 
 
 ###Parameter
 1. Parameter has name.
-2. Parameter has alias.
+2. Parameter has alias. Alias is used in all formatters and loaders.
 3. Parameter can be required.
 4. Parameter declares java class which its value should has.
