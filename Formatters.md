@@ -24,6 +24,8 @@ Docx formatter basically replaces **${BandName.fieldName}** aliases with value f
 
 Docx template also supports growing tables. To link table with some band you should add **##band=BandName** marker to **first** cell of table. Then you can place **${fieldName}** aliases to the table and they will be automatically replaced with values from suitable band. 
 
+[The quick start guide] (/Haulmont/yarg/wiki/Quick-start#docx-report) contains a simple example of report creation
+
 # Xls formatter
 
 # Doc formatter
