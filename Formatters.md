@@ -20,7 +20,7 @@ Xlsx formatter supports formulas and charts. All formulas and charts should be p
 
 ### Inlining images
 
-The image inlining mechanism for xlsx formatter is similar to mechanism for docx described [here]. (/Haulmont/yarg/wiki/Formatters#inlining-images)
+The image inlining mechanism for xlsx formatter is similar to mechanism for docx described [here] (/Haulmont/yarg/wiki/Formatters#inlining-images)
 
 # Docx formatter
 
