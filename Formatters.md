@@ -20,7 +20,7 @@ Xlsx formatter supports formulas and charts. All formulas and charts should be p
 
 ### Inlining html
 
-Inlining html is not supported for both xlsx and xls templates.
+**Inlining html is not supported for both xlsx and xls templates.**
 
 ### Inlining images
 
