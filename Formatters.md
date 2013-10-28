@@ -40,7 +40,7 @@ You can see an example of html inlining in [quick start] (/Haulmont/yarg/wiki/Qu
 
 # Xls formatter
 
-Xls formatter has the similar abilities and requirements with [xlsx formatter] (/Haulmont/yarg/wiki/Formatters#xlsx-formatter). The only difference is that xls formatter can not process charts.
+Xls formatter has the similar abilities and requirements with [xlsx formatter] (/Haulmont/yarg/wiki/Formatters#xlsx-formatter). The only difference is that xls formatter does not support charts.
 
 # Doc formatter
 
