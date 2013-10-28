@@ -36,7 +36,7 @@ You should do following steps
 1. Load html into some band's field
 2. Create a field formatter which points to this field and has **${html}** as format value. 
 
-You can see an example of html inlining in [quick start] (/Haulmont/yarg/wiki/Quick-start#docx-report) (the field ${Main.signature}).
+You can see an example of html inlining in [quick start] (/Haulmont/yarg/wiki/Quick-start#template-1) (the field ${Main.signature}).
 
 # Xls formatter
 
