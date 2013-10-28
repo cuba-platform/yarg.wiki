@@ -43,11 +43,9 @@ You can see an example of html inlining in [quick start] (/Haulmont/yarg/wiki/Qu
 There are 2 ways to inline image into docx and doc templates.
 
 1. Load binary content to band and inline it as binary data.
-
 To use this ability you have to create a field format for field which contain binary data. Format should has following form - **${bitmap:WIDTHxHEIGHT}** where WIDTH and HEIGHT is integer values.
 
 2. Load URL to band and inline image using URL.
-
 To use this ability you have to create a field format for field which contain image URL. Format should has following form - **${image:WIDTHxHEIGHT}** where WIDTH and HEIGHT is integer values.
 
 # Xls formatter
