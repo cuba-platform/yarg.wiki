@@ -9,13 +9,13 @@ This library has been developed to simplify reports generation. Basically it all
 
 # Why should I use this library?
 
-From our point of view the main goal of software engineering today is reducing costs of development. By cost we mean time spent by developers when writing code from scratch or support existing. This library has been developed to simplify a very common task - report generation.
+From our point of view the main trend of software engineering today is reducing the costs of development. By cost we mean time spent by developers on support existing code or writing it from scratch. This library has been developed to simplify a very common task - report generation.
 
-We have developed our reporting engine (as part of our [platform CUBA] (https://www.cuba-platform.com/)), because no **free** solution has satisfied the requirements (complexity and flexibility) needed for enterprise systems (document management systems, automatization systems, information systems), which are systems we usually develop. 
+We have developed our own reporting engine (as part of our [CUBA] (https://www.cuba-platform.com/) platform), because no **free** solution we could find has satisfied the requirements of our projects in terms of features and flexibility. These projects are usually enterprise applications (like document management, automation or information systems). 
 
-0. **Yarg** is ready solution, used in most of our projects.
-1. **Yarg** offers more than template processing, it also can manage data loading and transformation.
-2. **Yarg** allows users to use world standard applciations to create report templates: MS Excel and MS Word (and OpenOffice/LibreOffice of course). 
+0. **Yarg** is a ready solution, used in most of our projects.
+1. **Yarg** offers more than template processing, it can also manage data loading and transformation.
+2. **Yarg** allows users to use world standard applciations to create report templates: MS Excel and Word as well as surely OpenOffice/LibreOffice. 
 3. **Yarg** has same rules for all supported formats: xls, xlsx, doc, docx, odt, html, ftl. This allow you to change template or data loader type, and report will work fine. 
 4. **Yarg** allows you to extend, override or add new functionallity.
 5. **Yarg** has simple console interface which allows to use it outside of Java area.
