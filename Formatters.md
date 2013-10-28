@@ -33,7 +33,7 @@ Docx template also supports growing tables. To link table with some band you sho
 Docx formatter allows you to put html to certain alias place. 
 You should do following steps
 
-1. Load html into any band's field
+1. Load html into some band's field
 2. Create a field formatter which points to this field and has **${html}** as format value. 
 
 # Xls formatter
