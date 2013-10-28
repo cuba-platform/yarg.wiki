@@ -18,6 +18,10 @@ Xlsx formatter supports formulas and charts. All formulas and charts should be p
 
 [The quick start guide] (/Haulmont/yarg/wiki/Quick-start#xlsx-report) contains a simple example of report creation.
 
+### Inlining html
+
+Inlining html is not supported for both xlsx and xls templates.
+
 ### Inlining images
 
 The image inlining mechanism for xlsx formatter is similar to mechanism for docx described [here] (/Haulmont/yarg/wiki/Formatters#inlining-images)
