@@ -36,6 +36,8 @@ You should do following steps
 1. Load html into some band's field
 2. Create a field formatter which points to this field and has **${html}** as format value. 
 
+You can see an example of html inlining in [quick start] (/Haulmont/yarg/wiki/Quick-start#docx-report) (the field ${Main.signature}).
+
 # Xls formatter
 
 Xls formatter has the similar abilities and requirements with [xlsx formatter] (/Haulmont/yarg/wiki/Formatters#xlsx-formatter). The only difference is that xls formatter can not process charts.
