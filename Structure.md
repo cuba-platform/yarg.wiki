@@ -34,7 +34,7 @@ Let's consider following class diagram which describe well the structure of any 
 2. Format has format description (String). It might be a standard java format strings (as `##,##` or `dd-MM-yyyy`)
 
 ###Parameter
-1. Parameter has name.
+1. Parameter has name. Name should only contain letters, numbers or "_" symbol.
 2. Parameter has alias. Alias can be used in all formatters and loaders.
 3. Parameter can be declared required.
 4. Parameter declares java class. The parameter value must be the instance of this class.
