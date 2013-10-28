@@ -10,16 +10,16 @@ Let's consider following class diagram which describe well the structure of any 
 
 ### Band
 
-1. Band contains link to parent band (Root band doesn't have parent).
+1. Band has name (String). Name should only contain letters, numbers or "_" symbol.
 2. Band contains list of children bands.
 3. Band contains list of queries which describe how to load data for certain band.
-4. Band has name.
+4. Band may contain link to parent band (Root band doesn't have parent).
 
 ### Query
 
 1. Query has name (String).
 2. Query has script (String). Script is contains sql or groovy or smth else.
-3. Query has a loader type (sql, groovy, etc...) (String). `com.haulmont.yarg.loaders.factory.ReportLoaderFactory`  defines supported loaders.
+3. Query has a loader type (sql, groovy, etc...) (String). `com.haulmont.yarg.loaders.factory.ReportLoaderFactory` defines supported loaders.
 
 ### Template
 1. Template has code (String). Code is used to create report using certain template.
@@ -35,6 +35,6 @@ Let's consider following class diagram which describe well the structure of any 
 
 ###Parameter
 1. Parameter has name.
-2. Parameter has alias. Alias is used in all formatters and loaders.
-3. Parameter can be required.
-4. Parameter declares java class which its value should has.
+2. Parameter has alias. Alias can be used in all formatters and loaders.
+3. Parameter can be declared required.
+4. Parameter declares java class. The parameter value must be the instance of this class.
