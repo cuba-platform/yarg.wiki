@@ -38,6 +38,10 @@ You should do following steps
 
 You can see an example of html inlining in [quick start] (/Haulmont/yarg/wiki/Quick-start#template-1) (the field ${Main.signature}).
 
+### Inlining images
+
+TODO
+
 # Xls formatter
 
 Xls formatter has the similar abilities and requirements with [xlsx formatter] (/Haulmont/yarg/wiki/Formatters#xlsx-formatter). The only difference is that xls formatter does not support charts.
