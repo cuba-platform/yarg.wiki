@@ -7,6 +7,16 @@ This library has been developed to simplify reports generation. Basically it all
 
 [See the quick start](/Haulmont/yarg/wiki/Quick-start)
 
+# Why should I use this library?
+
+From our point of view the main goal of software engineering today is reducing cost of development. By cost we mean time spent by developers when writing code from scratch or support existing. 
+
+We have developed our reporting engine because no **free** solution has satisfied the requirements ( complexity and flexibility) needed for enterprise systems (document management systems, automatization systems, information systems), which are systems we usually develop. 
+1. Most of free reporting solutions offer only template processing, and do not cover data loading, transforming, etc. 
+2. Often they do not have simple enough tools for report creation. 
+3. Often they use their own format of files, which is not user friendly for expierenced users who create reports in our systems.
+4. 
+
 # How to build
 
 The only thing you need to build **Yarg** is installed [Gradle 1+] (http://www.gradle.org/). 
