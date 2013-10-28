@@ -22,7 +22,7 @@ Xlsx formatter supports formulas and charts. All formulas and charts should be p
 
 This formatter can process docx template files.
 
-Docx formatter basically replaces **${BandName.fieldName}** aliases with value from suitable band. You also can provide a detailed path to certain band using following alias **${ParentBand.ChildBand.fieldName}**.
+Docx formatter basically replaces **${BandName.fieldName}** aliases with value from suitable band. You also can provide a detailed path to certain band using following alias **${ParentBand.ChildBand.fieldName}** (if you have duplicated band names in different levels of hierarchy).
 
 Docx template also supports growing tables. To link table with some band you should add **##band=BandName** marker to **first** cell of table. Then you can place **${fieldName}** aliases to the table and they will be automatically replaced with values from suitable band. 
 
