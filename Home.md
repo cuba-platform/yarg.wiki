@@ -29,7 +29,7 @@ The only thing you need to build **Yarg** is installed [Gradle 1+] (http://www.g
 
 When you have installed it, just run `gradle assemble` in folder containing build.gradle file.
 
-The resulting jar file will be placed to `./core/build/libs folder`.
+The resulting jar file will be placed to `./core/build/libs` folder.
 
 # Data structure
 Report is an object constructed from several parts.
