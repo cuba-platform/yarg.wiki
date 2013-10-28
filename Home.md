@@ -21,7 +21,7 @@ We have developed our reporting engine (as part of our [platform CUBA] (https://
 5. **Yarg** has simple console interface which allows to use it outside of Java area.
 6. **Yarg** allows you to store report structure in simple xml (which allows to store reports in VCS).
 7. **Yarg** uses Groovy and it allows you to change complex report logic at runtime.
-8. **Yarg** is fully embeddable. It can deal with any dependecy injection frameworks (Spring, Guice, etc).
+8. **Yarg** is fully embeddable. It can deal with any dependency injection frameworks (Spring, Guice, etc).
 
 # How to build
 
