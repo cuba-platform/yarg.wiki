@@ -28,6 +28,12 @@ Docx template also supports growing tables. To link table with some band you sho
 
 [The quick start guide] (/Haulmont/yarg/wiki/Quick-start#docx-report) contains a simple example of report creation
 
+### Inlining html
+Docx formatter allows you to put html to certain alias place. 
+You should do following steps
+1. Load html into any band's field
+2. Create a field formatter which points to this field and has **${html}** as format value. 
+
 # Xls formatter
 
 Xls formatter has the similar abilities and requirements with [xlsx formatter] (/Haulmont/yarg/wiki/Formatters#xlsx-formatter). The only difference is that xls formatter can not process charts.
