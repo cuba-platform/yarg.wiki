@@ -9,9 +9,9 @@ This library has been developed to simplify reports generation. Basically it all
 
 # Why should I use this library?
 
-From our point of view the main goal of software engineering today is reducing cost of development. By cost we mean time spent by developers when writing code from scratch or support existing. 
+From our point of view the main goal of software engineering today is reducing costs of development. By cost we mean time spent by developers when writing code from scratch or support existing. This library has been developed to simplify a very common task - report generation.
 
-We have developed our reporting engine (as part of our [platform CUBA] (https://www.cuba-platform.com/)) because no **free** solution has satisfied the requirements ( complexity and flexibility) needed for enterprise systems (document management systems, automatization systems, information systems), which are systems we usually develop. 
+We have developed our reporting engine (as part of our [platform CUBA] (https://www.cuba-platform.com/)), because no **free** solution has satisfied the requirements (complexity and flexibility) needed for enterprise systems (document management systems, automatization systems, information systems), which are systems we usually develop. 
 
 0. **Yarg** is ready solution, used in most of our projects.
 1. **Yarg** offers more than template processing, it also can manage data loading and transformation.
@@ -19,7 +19,7 @@ We have developed our reporting engine (as part of our [platform CUBA] (https://
 4. **Yarg** allows you to extend, override or add new formatters and loaders.
 5. **Yarg** has simple console interface which allows to use it outside of Java area.
 6. **Yarg** allows you to store report structure in simple xml (which allows to store reports in VCS).
-7. **Yarg** uses groovy and it allows you to change complex report logic at runtime.
+7. **Yarg** uses Groovy and it allows you to change complex report logic at runtime.
 
 # How to build
 
