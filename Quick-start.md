@@ -120,7 +120,7 @@ ReportBuilder reportBuilder = new ReportBuilder();
                 "                               'addLine1': '1600 Amphitheatre Pkwy',\n" +
                 "                               'addLine2': 'Mountain View, USA',\n" +
                 "                               'addLine3':'CA 94043',\n" +
-                "                               'signature':'<html><body><b><font color=\"red\">Mr. Yarg</font></b></body></html>'\n" +
+                "                               'signature':'<html><body><b><font color='red'>Mr. Yarg</font></b></body></html>'\n" +
                 "                            ]]", "groovy").build();
 
 
