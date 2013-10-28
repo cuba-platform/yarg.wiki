@@ -48,6 +48,9 @@ To use this ability you have to create a field format for field which contain bi
 2. Load URL to band and inline image using URL.
 To use this ability you have to create a field format for field which contain image URL. Format should has following form - **${image:WIDTHxHEIGHT}** where WIDTH and HEIGHT is integer values.
 
+3. You also can create and register your own content inliner. 
+See the list `com.haulmont.yarg.formatters.impl.AbstractFormatter#contentInliners` where you can add your own inliners during formatter construction. 
+
 # Xls formatter
 
 Xls formatter has the similar abilities and requirements with [xlsx formatter] (/Haulmont/yarg/wiki/Formatters#xlsx-formatter). The only difference is that xls formatter does not support charts.
