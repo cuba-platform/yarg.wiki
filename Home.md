@@ -11,11 +11,15 @@ This library has been developed to simplify reports generation. Basically it all
 
 From our point of view the main goal of software engineering today is reducing cost of development. By cost we mean time spent by developers when writing code from scratch or support existing. 
 
-We have developed our reporting engine because no **free** solution has satisfied the requirements ( complexity and flexibility) needed for enterprise systems (document management systems, automatization systems, information systems), which are systems we usually develop. 
-1. Most of free reporting solutions offer only template processing, and do not cover data loading, transforming, etc. 
-2. Often they do not have simple enough tools for report creation. 
-3. Often they use their own format of files, which is not user friendly for expierenced users who create reports in our systems.
-4. 
+We have developed our reporting engine (as part of our [platform CUBA] (https://www.cuba-platform.com/)) because no **free** solution has satisfied the requirements ( complexity and flexibility) needed for enterprise systems (document management systems, automatization systems, information systems), which are systems we usually develop. 
+
+0. **Yarg** is ready solution, used in most of our projects.
+1. **Yarg** offers more than template processing, it also can manage data loading and transformation.
+2. **Yarg** allows users to use world standard applciations to create report templates: MS Excel and MS Word (OpenOffice and LibreOffice of course). 
+4. **Yarg** allows you to extend, override or add new formatters and loaders.
+5. **Yarg** has simple console interface which allows to use it outside of Java area.
+6. **Yarg** allows you to store report structure in simple xml (which allows to store reports in VCS).
+7. **Yarg** uses groovy and it allows you to change complex report logic at runtime.
 
 # How to build
 
