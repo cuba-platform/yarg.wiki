@@ -103,7 +103,7 @@ You can see the [xml] (/Haulmont/yarg/blob/master/core/test/sample/incomes/incom
 For next report let's create report directly from java code. The following code uses implementations and builders provided by **Yarg**, but of course you can use your own implementations of necessary interfaces.
 
 ### Structure
-```
+```java
 ReportBuilder reportBuilder = new ReportBuilder();
         ReportTemplateBuilder reportTemplateBuilder = new ReportTemplateBuilder()
                 .documentPath("./test/sample/invoice/invoice.docx")
@@ -119,7 +119,8 @@ ReportBuilder reportBuilder = new ReportBuilder();
                 "                               'date' : new Date(),\n" +
                 "                               'addLine1': '1600 Amphitheatre Pkwy',\n" +
                 "                               'addLine2': 'Mountain View, USA',\n" +
-                "                               'addLine3':'CA 94043'\n" +
+                "                               'addLine3':'CA 94043',\n" +
+                "                               'signature':'<html><body><b><font color=\"red\">Mr. Yarg</font></b></body></html>'\n" +
                 "                            ]]", "groovy").build();
 
 
@@ -132,6 +133,7 @@ ReportBuilder reportBuilder = new ReportBuilder();
 
         reportBuilder.band(main);
         reportBuilder.band(items);
+        reportBuilder.format(new ReportFieldFormatImpl("Main.signature", "${html}"));
 
         Report report = reportBuilder.build();
 
