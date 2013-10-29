@@ -1,15 +1,15 @@
-Basically, data loaders are objects of class implementing interface com.haulmont.yarg.loaders.ReportDataLoader. 
+Data loaders are objects of class implementing interface com.haulmont.yarg.loaders.ReportDataLoader. 
 
-You can implement any logic in your own data loaders. To register custom data loader you should register it using `com.haulmont.yarg.loaders.factory.DefaultLoaderFactory#registerDataLoader` instance, or implement your own implementation of `com.haulmont.yarg.loaders.factory.ReportLoaderFactory`.
+You can implement any logic in your own data loaders. In order to register custom data loader you should register it using `com.haulmont.yarg.loaders.factory.DefaultLoaderFactory#registerDataLoader` instance, or create your own implementation of `com.haulmont.yarg.loaders.factory.ReportLoaderFactory`.
 
-**Yarg** provides 2 types of loaders by default : groovy loader and sql loader.
+**Yarg** provides two types of loaders by default : groovy loader and sql loader.
 
 ### Sql data loader 
 The default implementation is `com.haulmont.yarg.loaders.impl.SqlDataLoader`.
 
 This loader uses sql to extract data for reports. To use it you should set ReportQuery#type to **sql** in xml file or using report builder.
 
-Let's consider following example.
+Let's consider the following example.
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -51,11 +51,12 @@ Let's consider following example.
 </report>
 ```
 
-This report contains 2 report queries which use sql data loader (You can see it in query element's attribute **type**). 
+This report contains two report queries which use sql data loader (you can see it in query element's attribute **type**).
 
-This queries contain plain sql script, which though can contain placeholders for external params: **${paramName}**. Also query of nested band can use data of parent band (you can see it in "Item" query which uses **month** field from parent band **Month** (**${Month.month}**)).
+These queries contain plain sql script, which can as well contain placeholders for external params: **${paramName}**. In addition, query of a nested band can use data of parent band. You can see it in "Item" query which uses month field from parent band Month (**${Month.month}**).
 
-You can note that all output fields of query are marked with aliases (using as "aliasName"). It's not necessary, but is very useful and recommended to consider, cause some databases (like postgres and hsql) can change case of output fields (in considered case you'd receive **MONTH** instead of **month** field).
+You can note that all output fields of query are marked with aliases (using as "aliasName"). It is not mandatory, but is very useful and recommended to consider, because some databases (like postgres and hsql) can change case of output fields (in the considered case you would get **MONTH** instead of **month** field).
+
 
 ### Groovy data loader
 
