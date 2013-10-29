@@ -24,8 +24,25 @@ We have developed our own reporting engine (as part of our [CUBA] (https://www.c
 8. **Yarg** is fully embeddable. It can deal with any dependency injection frameworks (Spring, Guice, etc).
 9. The main use case for **Yarg** is using it as an embedded reporting engine in your application. It does not have a visual interface, but its data structure is simple so that if needed, you can easily create the interface using UI framework and design approach of your choice. 
 
+# How to include it to my project?
 
-# How to build
+1. You should add our mave repository to your project. 
+
+[https://repo.cuba-platform.com/content] (https://repo.cuba-platform.com/content)
+User: cuba
+Password: cuba123
+
+2. You should add the following dependecy to your project
+
+```xml
+<dependency>
+  <groupId>com.haulmont.yarg</groupId>
+  <artifactId>yarg</artifactId>
+  <version>1.0.5</version>
+</dependency>
+```
+
+# How to build?
 
 The only thing you need to build **Yarg** is installed [Gradle 1+] (http://www.gradle.org/). 
 
