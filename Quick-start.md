@@ -55,10 +55,10 @@ Let us create xlsx template
 
   ![overview](/Haulmont/yarg/wiki/pictures/quick-xlsx/overview.png)
 
-We have to mark certain parts of template as **named regions**. Each band described in xml should have matched named region (names should be equal).
+We should mark certain parts of template as **named regions**. Each band described in xml should have a matching named region (names should be equal).
 Region can contain a special placeholders for output fields: **${fieldName}**. While rendering the document, these placeholders are replaced by certain values from bands. In other words band data is rendered into named region.
 
-Let's create **Header** named region
+Let us create **Header** named region
 
   ![overview](/Haulmont/yarg/wiki/pictures/quick-xlsx/header.png)
 
@@ -70,14 +70,14 @@ Then **Footer** named region
 
   ![overview](/Haulmont/yarg/wiki/pictures/quick-xlsx/footer.png)
 
-Finally let's create **Chart** named region
+Finally let us create **Chart** named region.
 
   ![overview](/Haulmont/yarg/wiki/pictures/quick-xlsx/chart.png)
 
 
-Now data selected in **Incomes** band will be rendered into **Incomes** named region and etc. 
+Now the data selected in **Incomes** band will be rendered into **Incomes** named region and so on. 
 
-Next, we have to create code which will run the report.
+Next, we should create code which will run the report.
 
 ```java
         Report report = new DefaultXmlReader()
@@ -101,7 +101,7 @@ You can see the [xml] (/Haulmont/yarg/blob/master/core/test/sample/incomes/incom
 
 # Docx report
 
-For next report let's create report directly from java code. The following code uses implementations and builders provided by **Yarg**, but of course you can use your own implementations of necessary interfaces.
+For next report let's create report directly from Java code. The following code uses implementations and builders provided by **Yarg**, but you can use your own implementations of necessary interfaces if needed.
 
 ### Structure
 ```java
@@ -149,16 +149,16 @@ ReportBuilder reportBuilder = new ReportBuilder();
 
 ### Template
 
-Let's create a docx template, containing placeholders and 1 table.
+Let's create a docx template, containing placeholders and one table.
 
 ![overview](/Haulmont/yarg/wiki/pictures/quick-docx/overview.png) 
 
-Placeholders which don't lie into tables linked with bands should have band name before field name: **${BandName.fieldName}**
+Placeholders which are not contained within tables linked with bands should have band name before field name: **${BandName.fieldName}**
 
 ![overview](/Haulmont/yarg/wiki/pictures/quick-docx/main.png)
 
 If you want to create a table which will be filled by band data, you should link it with certain band.
-To do this you need to create **##band=BandName** marker (where BandName is certain band's name) in first cell of table the table.
+To do this you need to create **##band=BandName** marker (where BandName is certain band's name) in the first cell of the table.
 
 ![overview](/Haulmont/yarg/wiki/pictures/quick-docx/table.png)
 
