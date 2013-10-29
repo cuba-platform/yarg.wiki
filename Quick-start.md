@@ -1,9 +1,9 @@
-This page describes how you can quickly create a report. It only considers 2 types of templates (xlsx and docx), cause doc and xls are almost similar. 
+This page contains a step-by-step guide on creating two simple reports. It only considers two types of templates (xlsx and docx), because doc and xls are almost similar.
 # Xlsx report
 
-First of all we have to describe report structure: how to load data, how to structurize it and how to render to template.
+First of all we need to describe report structure, containing instructions on how to load data, structure it and render to template.
 
-There are 2 ways - create report object directly from java code or use xml descriptor. Let's consider the way with xml here and direct creation in next example.
+There are two ways - create report object directly from java code or use xml descriptor. Let us consider the way with xml here and direct creation in next example.
 
 ### Structure
 The following xml describes the report structure.
@@ -40,17 +40,18 @@ The following xml describes the report structure.
 </report>
 ```
 
-1. Templates tag describes set of report template, usually report has 1 template and this example as well. You need to set documentName, documentPath, outputType and outputNamePattern.
-2. Root band tag describes root of bands hierarchy. Each report should have one root band. Root band contains another bands which can load data.
-3. Band tag has 2 attributes: name and orientation (H or V which means **H**orizontally and **V**ertically). Also band contains list of queries and list of inner bands.
-4. Queries tag contains queries for data loading.
-5. Query tag contains 2 attributes: name and type (sql or groovy), and script element which contains script for data loading (obviously).  
+1.	Templates tag describes set of report template, usually report has one template, as in  this example. You need to set documentName, documentPath, outputType and outputNamePattern.
+2.	Root band tag describes root of bands hierarchy. Each report should have a single root band. Root band contains other bands which can load data.
+3.	Band tag has two attributes: name and orientation (H or V which means Horizontally and Vertically). A band also contains the list of queries and the list of inner bands.
+4.	Queries tag contains queries for data loading.
+5.	Query tag contains two attributes: name and type (sql or groovy), and script element which contains script for data loading.
 
-We have described report structure. Now we need to create a template.
+Now we have described report structure and next step is creating a template.
+
 
 ### Template 
 
-Let's create xlsx template
+Let us create xlsx template
 
   ![overview](/Haulmont/yarg/wiki/pictures/quick-xlsx/overview.png)
 
