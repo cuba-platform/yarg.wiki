@@ -14,10 +14,10 @@ There are several requirements for template
 
 As you know from [Structure] (/Haulmont/yarg/wiki/Structure) bands can be horizontally and vertically oriented. If band is horizontal - suitable named region will grow downward, vertical will grow rightward.
 
-Also bands are organized in tree-like structure, so bands can be nested to another bands. Xls formatter render such bands using the following algorithm: 
+Also bands are organized in tree-like structure, so some bands can be nested to another (these bands are called **children** bands). Xlsx formatter render children bands using the following algorithm: 
 
 1. Write the first row of parent band.
-2. Write all first row's nested bands.
+2. Write all first row's children rows.
 3. Write the next row of parent band.
 
 Xlsx formatter supports formulas and charts. All formulas and charts should be placed in named ranges linked with bands.
