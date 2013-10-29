@@ -1,15 +1,15 @@
-When band data is loaded and structurized, we need to describe how to create resulting document. **Yarg** introduces and abstraction named `com.haulmont.yarg.formatters.ReportFormatter`, which is a simple description of class that can create some binary document. You can implement any logic in your own formatters. Also you can extend `com.haulmont.yarg.formatters.impl.AbstractFormatter` class, which contains many usable features for formatters. 
+When band data is loaded and structured, we need to describe how to create resulting document. **Yarg** introduces an abstraction named `com.haulmont.yarg.formatters.ReportFormatter`, which is a simple description of class that can create some binary document. You can implement any logic in your own formatters. Also you can extend `com.haulmont.yarg.formatters.impl.AbstractFormatter` class, which contains many usable features for formatters. 
 
-By default, **Yarg** provide several types of formatters.
+By default, **Yarg** provides several types of formatters.
 
 # Xlsx formatter
 This formatter can process xlsx template files. 
 
 There are several requirements for template
 
-1. Template should contain **named regions** for each of loaded bands.
- For instance, report has 2 bands - Header and Data. This means that template also should have Header and Data **named ranges**.
-2. Vice versa, each part of sheet you want to show should be a band in report (at least an empty band).
+1. Template should contain **named regions** for each of the loaded bands.
+ For instance, report has two bands - Header and Data. This means that template should also have Header and Data **named ranges**.
+2. Vice versa, each part of the sheet you want to show should be a band in report (at least an empty band).
 3. Named range should contain placeholders (**${fieldName}**), describing which data should be loaded there.
 
 As you know from Structure bands can be horizontally and vertically oriented. If band is horizontal - suitable named region will grow downward, vertical will grow rightward.
@@ -24,22 +24,22 @@ Xlsx formatter supports formulas and charts. All formulas and charts should be p
 
 ### Inlining images
 
-The image inlining mechanism for xlsx formatter is similar to mechanism for docx described [here] (/Haulmont/yarg/wiki/Formatters#inlining-images)
+The images inlining mechanism for xlsx formatter is similar to mechanism for docx described [here] (/Haulmont/yarg/wiki/Formatters#inlining-images)
 
 # Docx formatter
 
 This formatter can process docx template files.
 
-Docx formatter basically replaces **${BandName.fieldName}** aliases with value from suitable band. You also can provide a detailed path to certain band using following alias **${ParentBand.ChildBand.fieldName}** (if you have duplicated band names in different levels of hierarchy).
+Docx formatter replaces **${BandName.fieldName}** aliases with values from suitable band. You can also provide a detailed path to certain band using the following alias format **${ParentBand.ChildBand.fieldName}** (this can be useful if you have duplicated band names in different levels of hierarchy).
 
-Docx template also supports growing tables. To link table with some band you should add **##band=BandName** marker to **first** cell of table. Then you can place **${fieldName}** aliases to the table and they will be automatically replaced with values from suitable band. 
+Docx template also supports growing tables. You should add **##band=BandName** marker to the **first** cell of table to link table with some band. Then you can place **${fieldName}** aliases to the table and they will be automatically replaced with the values from suitable band. 
 
 [The quick start guide] (/Haulmont/yarg/wiki/Quick-start#docx-report) contains a simple example of report creation
 
 ### Inlining html
 
 Docx formatter allows you to put html to certain alias place. 
-You should do following steps
+You should take the following steps
 
 1. Load html into some band's field
 2. Create a field formatter which points to this field and has **${html}** as format value. 
@@ -48,27 +48,27 @@ You can see an example of html inlining in [quick start] (/Haulmont/yarg/wiki/Qu
 
 ### Inlining images
 
-There are 2 ways to inline image into docx and doc templates.
+There are two ways to inline image into docx and doc templates.
 
 1. Load binary content to band and inline it as binary data.
-To use this ability you have to create a field format for field which contain binary data. Format should has following form - **${bitmap:WIDTHxHEIGHT}** where WIDTH and HEIGHT is integer values.
+To use this ability you should create a field format for field which contains binary data. Format should have the following form - **${bitmap:WIDTHxHEIGHT}** where WIDTH and HEIGHT is integer values.
 
 2. Load URL to band and inline image using URL.
-To use this ability you have to create a field format for field which contain image URL. Format should has following form - **${image:WIDTHxHEIGHT}** where WIDTH and HEIGHT is integer values.
+To use this ability you should create a field format for field which contain image URL. Format should have the following form - **${image:WIDTHxHEIGHT}** where WIDTH and HEIGHT is integer values.
 
-3. You also can create and register your own content inliner. 
+3. You can also create and register your own content inliner. 
 See the list `com.haulmont.yarg.formatters.impl.AbstractFormatter#contentInliners` where you can add your own inliners during formatter construction. 
 
 # Xls formatter
 
-Xls formatter has the similar abilities and requirements with [xlsx formatter] (/Haulmont/yarg/wiki/Formatters#xlsx-formatter). The only difference is that xls formatter does not support charts.
+Xls formatter has similar featiures and requirements as [xlsx formatter] (/Haulmont/yarg/wiki/Formatters#xlsx-formatter). The only difference is that xls formatter does not support charts.
 
 # Doc formatter
 
-Doc formatter has the similar abilities and requirements with [docx formatter] (/Haulmont/yarg/wiki/Formatters#docx-formatter). 
+Doc formatter has similar features and requirements as[docx formatter] (/Haulmont/yarg/wiki/Formatters#docx-formatter). 
 
-## Attention
-**DocFormatter uses OpenOffice API to create reports. If you need to deal with doc or odt templates - you have to install OpenOffice or LibreOffice**
+## Warning
+**DocFormatter uses OpenOffice API to create reports. If you need to produce doc or odt templates - you must  install OpenOffice or LibreOffice**
 
 ## How to integrate
 
