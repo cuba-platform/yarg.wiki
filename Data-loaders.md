@@ -60,13 +60,13 @@ You can note that all output fields of query are marked with aliases (using as "
 
 ### Groovy data loader
 
-Groovy data loader basically allows you to return data by groovy script. The only restriction to groovy script is that it have to return `List<Map<String, Object>>`.
+Groovy data loader allows to return data by a groovy script. The only restriction for the groovy script is that it must return `List<Map<String, Object>>`.
 
 All report parameters are accessible in script through **params** input parameter.
 ```groovy
     return [['field1':1, 'field2': 1 + params['someParameter']]]
 ```
-Parent band is also accessible in script as **parentBand** input parameter. It's an object of`com.haulmont.yarg.structure.BandData` class.
+Parent band is also accessible in the script as **parentBand** input parameter. It's an object of`com.haulmont.yarg.structure.BandData` class.
 
 Current report query is also passed to script as **reportQuery** input parameter. Its interface is `com.haulmont.yarg.structure.ReportQuery`. 
 
