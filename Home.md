@@ -38,7 +38,7 @@ We have developed our own reporting engine (as part of our [CUBA] (https://www.c
 </dependency>
 ```
 
-# How to build?
+# How to build it?
 
 The only thing you need to build **Yarg** is installed [Gradle 1+] (http://www.gradle.org/). 
 
