@@ -12,7 +12,13 @@ There are several requirements for template
 2. Vice versa, each part of the sheet you want to show should be a band in report (at least an empty band).
 3. Named range should contain placeholders (**${fieldName}**), describing which data should be loaded there.
 
-As you know from Structure bands can be horizontally and vertically oriented. If band is horizontal - suitable named region will grow downward, vertical will grow rightward.
+As you know from [Structure] (/Haulmont/yarg/wiki/Structure) bands can be horizontally and vertically oriented. If band is horizontal - suitable named region will grow downward, vertical will grow rightward.
+
+Also bands are organized in tree-like structure, so bands can be nested to another bands. Xls formatter render such bands using the following algorithm: 
+
+1. Write the first row of parent band.
+2. Write all first row's nested bands.
+3. Write the next row of parent band.
 
 Xlsx formatter supports formulas and charts. All formulas and charts should be placed in named ranges linked with bands.
 
