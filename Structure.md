@@ -5,6 +5,7 @@ Let's consider the following class diagram which describes the structure of any 
 ### Report
 
 Report contains:
+
 0. Name (String).
 1. Code (String).
 1. Link to root band. Bands are organized in tree-like structure, so each band can contain set of other bands, and also link to parent band.
@@ -15,6 +16,7 @@ Report contains:
 ### Band
 
 Band contains:
+
 1. Name (String). Name should only contain letters, numbers or "_" symbol.
 2. The list of children bands.
 3. The list of queries which describe how to load data for certain band.
