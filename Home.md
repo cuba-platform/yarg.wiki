@@ -1,9 +1,9 @@
 # Introduction to **Yarg**
-This library has been developed to simplify reports generation. Basically it allows to create a template in most common formats (doc, docs, xls, xlsx, html, ftl) and fill it with data loaded by sql, groovy or smth else.
+This library has been developed to simplify reports generation. In short, it allows to create a template in most common formats (doc, docs, xls, xlsx, html, ftl, csv) or a custom text format and fill it with data loaded by sql, groovy or other means.
 
-**Yarg** introduces common report structure, describing how to load data, how to structurize it, how to convert it and how to show it to user. Details will be described in **Data structure** item.
+**Yarg** introduces generic report structure, describing how to load data, how to structurize it, how to convert it and how to show it to user. Details are in **Data structure** section.
 
-**Yarg** separate report generation process into several steps - data loading, data conversion, templates filling. On each step you can select certain sort of actions to do. So each of this steps introduces a concept in the library: data loading introduces ReportDataLoader abstraction, data conversion introduces ReportFieldsConverter abstraction, templates filling introduces ReportFormatter abstraction. All of them will be described in **Data loaders** and **Formatters** items.
+**Yarg** splits report generation process into several steps - data loading, data conversion, templates filling. On each step you can select certain sort of actions to do. So each of these steps introduces a concept in the library: data loading introduces ReportDataLoader abstraction, data conversion introduces ReportFieldsConverter abstraction, templates filling introduces ReportFormatter abstraction. All of them will be described in **Data loaders** and **Formatters** sections.
 
 [See the quick start](/Haulmont/yarg/wiki/Quick-start)
 
