@@ -29,7 +29,7 @@ We have developed our own reporting engine (as part of our [CUBA] (https://www.c
 1. You should add our maven repository to your project: 
 [https://repo.cuba-platform.com/content] (https://repo.cuba-platform.com/content) (cuba/cuba123)
 
-2. You should add the following dependecy to your project
+2. You should add the following dependency to your project
 ```xml
 <dependency>
   <groupId>com.haulmont.yarg</groupId>
