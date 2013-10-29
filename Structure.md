@@ -1,19 +1,24 @@
-Let's consider following class diagram which describe well the structure of any **Yarg** report.
+Let's consider the following class diagram which describes the structure of any **Yarg** report.
 
 ![uml](/Haulmont/yarg/wiki/pictures/structure/uml.png)
 
 ### Report
-1. Report contains link to root band. Bands are organized in tree structure, so each band can contain set of other bands, and also link to parent band.
-2. Report contains list of templates. Template can be a file of necessary format (xlsx, docx, etc...) or it can be custom, which means that you have to write rendering class or script.
-3. Report contains list of field formats, which describe custom formats for certain fields.
-4. Report contains list of parameters. These are parameters used for data loading and document rendering.
+
+Report contains:
+0. Name (String).
+1. Code (String).
+1. Link to root band. Bands are organized in tree-like structure, so each band can contain set of other bands, and also link to parent band.
+2. The list of templates. Template can be a file of necessary format (xlsx, docx, etc...) or it can be custom, which means that you will need to write rendering class or script.
+3. The list of field formats, which describe custom formats for certain fields.
+4. The list of parameters. These are parameters used for data loading and document rendering.
 
 ### Band
 
-1. Band has name (String). Name should only contain letters, numbers or "_" symbol.
-2. Band contains list of children bands.
-3. Band contains list of queries which describe how to load data for certain band.
-4. Band may contain link to parent band (Root band doesn't have parent).
+Band contains:
+1. Name (String). Name should only contain letters, numbers or "_" symbol.
+2. The list of children bands.
+3. The list of queries which describe how to load data for certain band.
+4. Link to parent band (Root band doesn't have parent).
 
 ### Query
 
