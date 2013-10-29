@@ -29,17 +29,17 @@ We have developed our own reporting engine (as part of our [CUBA] (https://www.c
 
 The only thing you need to build **Yarg** is installed [Gradle 1+] (http://www.gradle.org/). 
 
-When you have installed it, just run `gradle assemble` in folder containing build.gradle file.
+When you have installed it, just run `gradle assemble` in the folder containing build.gradle file.
 
-The resulting jar file will be placed to `./core/build/libs` folder.
+The resulting jar file will be placed to the `./core/build/libs` folder.
 
 # Data structure
 Report is an object constructed from several parts.
-* ReportParameters are basically user defined parameters for data loading and report generation.
+* ReportParameters are user defined parameters for data loading and report generation. The values for those parameters should be provided when report is invoked.
 * ReportBands are tree organized (parent - children) entities which describe how to load data to fill some template region.
-* ReportQueries are included to bands and describe certain query (sql, groovy, etc)
-* ReportTemplates are documents (doc,docx,xls,xlsx,html) with special markup. 
-* ReportFieldFormats convert loaded data into apropriate format (date format, decimal format, etc).
+* ReportQueries are contained within bands and describe certain query (sql, groovy, etc)
+* ReportTemplates are documents (doc,docx,xls,xlsx,html or any other text format) with special markup. 
+* ReportFieldFormats convert loaded data into appropriate format (date format, decimal format, etc).
 
 [See more about data structure](/Haulmont/yarg/wiki/Structure)
 
@@ -47,7 +47,7 @@ Report is an object constructed from several parts.
 Data loaders load data which will be inserted into template. There are several types of loaders provided by **Yarg** by default.
 
 ## SqlDataLoader
-This data loader load data from SQL-compatible databases. See example below.
+This data loader loads data from SQL-compatible databases. See example below.
 
 ```sql
 select u.user_name as name, u.user_login as login, u.user_email as email
@@ -69,9 +69,9 @@ return [[
 [See more about data loaders](/Haulmont/yarg/wiki/Data-loaders)
 
 # Formatters
-**Yarg** provides following formatters by default: DocFormatter, DocxFormatter, HtmlFormatter, XLSFormatter, XlsxFormatter. Obviously each can process suitable type of template file. 
+**Yarg** provides following formatters by default: DocFormatter, DocxFormatter, HtmlFormatter, XLSFormatter, XlsxFormatter - each processing corresponding type of template file. 
 
-Template files contain special placeholders determining the data to put onto theirs place. Placeholders can has following forms **${fieldName}**, **${BandName.fieldName}**
+Template files contain special placeholders describing the data which they will be replaced with. Placeholders can have the following forms **${fieldName}**, **${BandName.fieldName}**
 
 [See more about formatters](/Haulmont/yarg/wiki/Formatters)
 
