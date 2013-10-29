@@ -20,7 +20,7 @@ Also bands are organized in tree-like structure, so some bands can be nested to 
 2. Write all first row's children rows.
 3. Write the next row of parent band.
 
-Please see the example of usage children bands: [template] (/Haulmont/yarg/blob/master/core/test/sample/financedetails/breakdown.xls), [Java code](/Haulmont/yarg/blob/master/core/test/sample/financedetails/BreakdownTest.java), [report xml] (/Haulmont/yarg/blob/master/core/test/sample/financedetails/breakdown.xml).
+See the example of usage children bands: [template] (/Haulmont/yarg/blob/master/core/test/sample/financedetails/breakdown.xls), [Java code](/Haulmont/yarg/blob/master/core/test/sample/financedetails/BreakdownTest.java), [report xml] (/Haulmont/yarg/blob/master/core/test/sample/financedetails/breakdown.xml).
 
 Xlsx formatter supports formulas and charts. All formulas and charts should be placed in named ranges linked with bands.
 
