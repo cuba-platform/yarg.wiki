@@ -29,7 +29,9 @@ We have developed our own reporting engine (as part of our [CUBA] (https://www.c
 1. You should add our mave repository to your project. 
 
 [https://repo.cuba-platform.com/content] (https://repo.cuba-platform.com/content)
+
 User: cuba
+
 Password: cuba123
 
 2. You should add the following dependecy to your project
