@@ -53,6 +53,6 @@ Template contains:
 
 ### Resulting data
 
-During data loading **Yarg** transforms report bands tree to the result bands tree. Please see the following picture to understand this process. 
+During data loading **Yarg** transforms report bands tree to the result bands tree. Please see the following picture which describes this process. 
 
 ![transform](/Haulmont/yarg/wiki/pictures/structure/transform.png)
