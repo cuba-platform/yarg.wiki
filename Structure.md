@@ -50,3 +50,9 @@ Template contains:
 2. Parameter has alias. Alias can be used in all formatters and loaders.
 3. Parameter can be declared required.
 4. Parameter declares Java class. The parameter value must be the instance of this class.
+
+### Resulting data
+
+During data loading **Yarg** transforms report bands tree to the result bands tree. Please see the following picture to understand this process. 
+
+![transform](/Haulmont/yarg/wiki/pictures/structure/transform.png)
