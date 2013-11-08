@@ -3,7 +3,7 @@ This library has been developed to simplify reports generation. In short, it all
 
 **Yarg** introduces generic report structure, describing how to load data, how to structurize it, how to convert it and how to show it to user. Details are in **Data structure** section.
 
-**Yarg** splits report generation process into several steps - data loading, data conversion, templates filling. On each step you can select certain sort of actions to do. So each of these steps introduces a concept in the library: data loading introduces ReportDataLoader abstraction, data conversion introduces ReportFieldsConverter abstraction, templates filling introduces ReportFormatter abstraction. All of them will be described in **Data loaders** and **Formatters** sections.
+**Yarg** splits report generation process into several steps - data loading, data conversion, templates filling. On each step you can select certain sort of actions to do. So each of these steps introduces a concept in the library: data loading introduces ReportDataLoader abstraction, data conversion introduces ReportFieldsConverter abstraction, templates filling introduces ReportFormatter abstraction. This is descibed in **Data loaders** and **Formatters** sections.
 
 [See the quick start](/Haulmont/yarg/wiki/Quick-start)
 
