@@ -1,4 +1,4 @@
-Data loaders are objects of class implementing interface com.haulmont.yarg.loaders.ReportDataLoader. 
+Data loaders are objects of class implementing interface `com.haulmont.yarg.loaders.ReportDataLoader`. 
 
 You can implement any logic in your own data loaders. In order to register custom data loader you should register it using `com.haulmont.yarg.loaders.factory.DefaultLoaderFactory#registerDataLoader` instance, or create your own implementation of `com.haulmont.yarg.loaders.factory.ReportLoaderFactory`.
 
