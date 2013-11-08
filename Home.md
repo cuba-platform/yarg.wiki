@@ -57,7 +57,11 @@ Report is an object constructed from several parts.
 [See more about data structure](/Haulmont/yarg/wiki/Structure)
 
 # Data loaders
-Data loaders load data which will be inserted into template. There are several types of loaders provided by **Yarg** by default.
+Data loaders load data which will be inserted into file template.
+
+The result of data loader's work is tree-like structure of bands.Each report band from report transforms to one or more bands (depending on how much rows return certain data loader).
+
+There are several types of loaders provided by **Yarg** by default.
 
 ## SqlDataLoader
 This data loader loads data from SQL-compatible databases. See example below.
