@@ -1,9 +1,9 @@
-This page describes how you can quickly create a report. It only considers 2 types of templates (xlsx and docx), cause doc and xls are almost similar. 
+This page contains a step-by-step guide on creating two simple reports. It only considers two types of templates (xlsx and docx), because doc and xls are almost similar.
 # Xlsx report
 
-First of all we have to describe report structure: how to load data, how to structurize it and how to render to template.
+First of all we need to describe report structure, containing instructions on how to load data, structure it and render to template.
 
-There are 2 ways - create report object directly from java code or use xml descriptor. Let's consider the way with xml here and direct creation in next example.
+There are two ways - create report object directly from java code or use xml descriptor. Let us consider the way with xml here and direct creation in next example.
 
 ### Structure
 The following xml describes the report structure.
@@ -40,24 +40,25 @@ The following xml describes the report structure.
 </report>
 ```
 
-1. Templates tag describes set of report template, usually report has 1 template and this example as well. You need to set documentName, documentPath, outputType and outputNamePattern.
-2. Root band tag describes root of bands hierarchy. Each report should have one root band. Root band contains another bands which can load data.
-3. Band tag has 2 attributes: name and orientation (H or V which means **H**orizontally and **V**ertically). Also band contains list of queries and list of inner bands.
-4. Queries tag contains queries for data loading.
-5. Query tag contains 2 attributes: name and type (sql or groovy), and script element which contains script for data loading (obviously).  
+1.	Templates tag describes set of report template, usually report has one template, as in  this example. You need to set documentName, documentPath, outputType and outputNamePattern.
+2.	Root band tag describes root of bands hierarchy. Each report should have a single root band. Root band contains other bands which can load data.
+3.	Band tag has two attributes: name and orientation (H or V which means Horizontally and Vertically). A band also contains the list of queries and the list of inner bands.
+4.	Queries tag contains queries for data loading.
+5.	Query tag contains two attributes: name and type (sql or groovy), and script element which contains script for data loading.
 
-We have described report structure. Now we need to create a template.
+Now we have described report structure and next step is creating a template.
+
 
 ### Template 
 
-Let's create xlsx template
+Let us create xlsx template
 
   ![overview](/Haulmont/yarg/wiki/pictures/quick-xlsx/overview.png)
 
-We have to mark certain parts of template as **named regions**. Each band described in xml should have matched named region (names should be equal).
+We should mark certain parts of template as **named regions**. Each band described in xml should have a matching named region (names should be equal).
 Region can contain a special placeholders for output fields: **${fieldName}**. While rendering the document, these placeholders are replaced by certain values from bands. In other words band data is rendered into named region.
 
-Let's create **Header** named region
+Let us create **Header** named region
 
   ![overview](/Haulmont/yarg/wiki/pictures/quick-xlsx/header.png)
 
@@ -69,14 +70,14 @@ Then **Footer** named region
 
   ![overview](/Haulmont/yarg/wiki/pictures/quick-xlsx/footer.png)
 
-Finally let's create **Chart** named region
+Finally let us create **Chart** named region.
 
   ![overview](/Haulmont/yarg/wiki/pictures/quick-xlsx/chart.png)
 
 
-Now data selected in **Incomes** band will be rendered into **Incomes** named region and etc. 
+Now the data selected in **Incomes** band will be rendered into **Incomes** named region and so on. 
 
-Next, we have to create code which will run the report.
+Next, we should create code which will run the report.
 
 ```java
         Report report = new DefaultXmlReader()
@@ -100,10 +101,10 @@ You can see the [xml] (/Haulmont/yarg/blob/master/core/test/sample/incomes/incom
 
 # Docx report
 
-For next report let's create report directly from java code. The following code uses implementations and builders provided by **Yarg**, but of course you can use your own implementations of necessary interfaces.
+For next report let's create report directly from Java code. The following code uses implementations and builders provided by **Yarg**, but you can use your own implementations of necessary interfaces if needed.
 
 ### Structure
-```
+```java
 ReportBuilder reportBuilder = new ReportBuilder();
         ReportTemplateBuilder reportTemplateBuilder = new ReportTemplateBuilder()
                 .documentPath("./test/sample/invoice/invoice.docx")
@@ -119,7 +120,8 @@ ReportBuilder reportBuilder = new ReportBuilder();
                 "                               'date' : new Date(),\n" +
                 "                               'addLine1': '1600 Amphitheatre Pkwy',\n" +
                 "                               'addLine2': 'Mountain View, USA',\n" +
-                "                               'addLine3':'CA 94043'\n" +
+                "                               'addLine3':'CA 94043',\n" +
+                "                               'signature':'<html><body><b><font color='red'>Mr. Yarg</font></b></body></html>'\n" +
                 "                            ]]", "groovy").build();
 
 
@@ -132,6 +134,7 @@ ReportBuilder reportBuilder = new ReportBuilder();
 
         reportBuilder.band(main);
         reportBuilder.band(items);
+        reportBuilder.format(new ReportFieldFormatImpl("Main.signature", "${html}"));
 
         Report report = reportBuilder.build();
 
@@ -146,16 +149,16 @@ ReportBuilder reportBuilder = new ReportBuilder();
 
 ### Template
 
-Let's create a docx template, containing placeholders and 1 table.
+Let's create a docx template, containing placeholders and one table.
 
 ![overview](/Haulmont/yarg/wiki/pictures/quick-docx/overview.png) 
 
-Placeholders which don't lie into tables linked with bands should have band name before field name: **${BandName.fieldName}**
+Placeholders which are not contained within tables linked with bands should have band name before field name: **${BandName.fieldName}**
 
 ![overview](/Haulmont/yarg/wiki/pictures/quick-docx/main.png)
 
 If you want to create a table which will be filled by band data, you should link it with certain band.
-To do this you need to create **##band=BandName** marker (where BandName is certain band's name) in first cell of table the table.
+To do this you need to create **##band=BandName** marker (where BandName is certain band's name) in the first cell of the table.
 
 ![overview](/Haulmont/yarg/wiki/pictures/quick-docx/table.png)
 
