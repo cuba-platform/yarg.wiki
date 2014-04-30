@@ -34,7 +34,7 @@ We have developed our own reporting engine (as part of our [CUBA] (https://www.c
 <dependency>
   <groupId>com.haulmont.yarg</groupId>
   <artifactId>yarg</artifactId>
-  <version>1.0.11</version>
+  <version>1.0.21</version>
 </dependency>
 ```
 
