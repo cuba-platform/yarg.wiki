@@ -94,8 +94,8 @@ Template files contain special placeholders describing the data which they will 
 
 #Samples
 
-[Incomes](/Haulmont/yarg/blob/master/core/test/sample/incomes/IncomesTest.java)
+[Incomes](/Haulmont/yarg/blob/master/core/modules/core/test/sample/incomes/IncomesTest.java)
 
-[Invoice](/Haulmont/yarg/blob/master/core/test/sample/invoice/InvoiceTest.java)
+[Invoice](/Haulmont/yarg/blob/master/core/modules/core/test/sample/invoice/InvoiceTest.java)
 
-[Breakdown](/Haulmont/yarg/blob/master/core/test/sample/financedetails/BreakdownTest.java)
+[Breakdown](/Haulmont/yarg/blob/master/core/modules/core/test/sample/financedetails/BreakdownTest.java)
