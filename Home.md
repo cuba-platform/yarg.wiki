@@ -26,7 +26,7 @@ We have developed our own reporting engine (as part of our [CUBA] (https://www.c
 
 # How to include binaries to my project?
 
-1. Just add the following dependency to your project
+Just add the following dependency to your project
 ```xml
 <dependency>
     <groupId>com.haulmont.yarg</groupId>
