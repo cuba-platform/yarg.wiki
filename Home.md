@@ -26,15 +26,12 @@ We have developed our own reporting engine (as part of our [CUBA] (https://www.c
 
 # How to include binaries to my project?
 
-1. You should add our maven repository to your project: 
-[https://repo.cuba-platform.com/content] (https://repo.cuba-platform.com/content) (cuba/cuba123)
-
-2. You should add the following dependency to your project
+1. Just add the following dependency to your project
 ```xml
 <dependency>
-  <groupId>com.haulmont.yarg</groupId>
-  <artifactId>yarg</artifactId>
-  <version>1.0.21</version>
+    <groupId>com.haulmont.yarg</groupId>
+    <artifactId>yarg</artifactId>
+    <version>1.0.26</version>
 </dependency>
 ```
 
