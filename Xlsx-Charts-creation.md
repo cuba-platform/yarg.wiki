@@ -1,1 +1,1 @@
-  ![overview](/Haulmont/yarg/wiki/pictures/chart-creation/chart-creation1.png)
+  ![picture 1](/Haulmont/yarg/wiki/pictures/chart-creation/chart-creation1.png)
