@@ -19,3 +19,7 @@ Data.
 Captions.
 
 ![picture 5](/Haulmont/yarg/wiki/pictures/chart-creation/chart-creation5.png)
+
+Then just run your report.
+
+![picture 6](/Haulmont/yarg/wiki/pictures/chart-creation/chart-creation6.png)
