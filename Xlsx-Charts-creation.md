@@ -1,1 +1,5 @@
-  ![picture 1](/Haulmont/yarg/wiki/pictures/chart-creation/chart-creation1.png)
+Let's see how to create charts in xlsx template. 
+
+First of all you need to create chart.   
+
+![picture 1](/Haulmont/yarg/wiki/pictures/chart-creation/chart-creation1.png)
