@@ -24,7 +24,8 @@ See the example of usage children bands: [template] (/Haulmont/yarg/blob/master/
 
 Xlsx formatter supports formulas and charts. All formulas and charts should be placed in named ranges linked with bands.
 
-(/Haulmont/yarg/wiki/Xlsx-Charts-creation) [Xlsx charts]
+[Xlsx charts] (/Haulmont/yarg/wiki/Xlsx-Charts-creation) 
+
 [The quick start guide] (/Haulmont/yarg/wiki/Quick-start#xlsx-report) contains a simple example of report creation.
 
 ### Inlining html
