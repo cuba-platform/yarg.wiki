@@ -31,7 +31,7 @@ Just add the following dependency to your project
 <dependency>
     <groupId>com.haulmont.yarg</groupId>
     <artifactId>yarg</artifactId>
-    <version>1.0.52</version>
+    <version>1.0.54</version>
 </dependency>
 ```
 
