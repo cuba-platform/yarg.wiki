@@ -4,7 +4,7 @@ You can implement any logic in your own data loaders. In order to register custo
 
 **Yarg** provides 3 types of loaders by default : Groovy loader, SQL loader and JSON loader.
 
-### Sql data loader 
+### SQL data loader 
 The default implementation is `com.haulmont.yarg.loaders.impl.SqlDataLoader`.
 
 This loader uses sql to extract data for reports. To use it you should set ReportQuery#type to **sql** in xml file or using report builder.
