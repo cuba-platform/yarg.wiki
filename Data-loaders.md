@@ -70,4 +70,42 @@ Parent band is also accessible in the script as **parentBand** input parameter. 
 
 Current report query is also passed to script as **reportQuery** input parameter. Its interface is `com.haulmont.yarg.structure.ReportQuery`. 
 
+### JSON data loader
+
+Sometimes you already have JSON structure with all necessary data. In this case you can use the JSON data loader to make queries to the structure. The data loader uses JsonPath syntax to query data from JSON tree.
+
+Let's consider the following example:
+
+We have the following JSON structure, describing the store with 2 books and 1 bicycle.
+```json
+{
+  "store": {
+    "book": [
+      {
+        "category": "reference",
+        "author": "Nigel Rees",
+        "title": "Sayings of the Century",
+        "price": 8.95
+      },
+      {
+        "category": "fiction",
+        "author": "Evelyn Waugh",
+        "title": "Sword of Honour",
+        "price": 12.99,
+        "isbn": "0-553-21311-3"
+      }
+    ],
+    "bicycle": {
+      "color": "red",
+      "price": 19.95
+    }
+  }
+}
+```
+
+If we want to select all books we should write the following code in report query:
+```
+    parameter=param1 $.store.book[*]
+```
+
 ### TODO howto create and use custom data loader
