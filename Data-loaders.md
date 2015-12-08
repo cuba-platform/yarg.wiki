@@ -72,7 +72,7 @@ Current report query is also passed to script as **reportQuery** input parameter
 
 ### JSON data loader
 
-Sometimes you already have JSON structure with all necessary data. In this case you can use the JSON data loader to make queries to the structure. The data loader uses JsonPath syntax to query data from JSON tree.
+Sometimes you already have JSON structure with all necessary data. In this case you can use the JSON data loader to make queries to the structure. The data loader uses [JsonPath](https://github.com/jayway/JsonPath) syntax to query data from JSON tree.
 
 Let's consider the following example:
 
