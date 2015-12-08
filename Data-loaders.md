@@ -64,7 +64,7 @@ Groovy data loader allows to return data by a groovy script. The only restrictio
 
 All report parameters are accessible in script through **params** input parameter.
 ```groovy
-    return [['field1':1, 'field2': 1 + params['someParameter']]]
+return [['field1':1, 'field2': 1 + params['someParameter']]]
 ```
 Parent band is also accessible in the script as **parentBand** input parameter. It's an object of`com.haulmont.yarg.structure.BandData` class.
 
@@ -105,7 +105,9 @@ We have the following JSON structure, describing the store with 2 books and 1 bi
 
 If we want to select all books we should write the following code in report query:
 ```
-    parameter=param1 $.store.book[*]
+parameter=param1 $.store.book[*]
 ```
+"parameter=param1" means that the loader will search for JSON string in param1 parameter.
+
 
 ### TODO howto create and use custom data loader
