@@ -110,4 +110,10 @@ parameter=param1 $.store.book[*]
 "parameter=param1" means that the loader will search for JSON string in param1 parameter.
 
 
-### TODO howto create and use custom data loader
+### How to create and use custom data loader
+There are 2 only steps to implement custom data loader:
+* implement `com.haulmont.yarg.loaders.ReportDataLoader` interface
+* register your data loader in your `com.haulmont.yarg.loaders.factory.ReportLoaderFactory` (by default it's `com.haulmont.yarg.loaders.factory.DefaultLoaderFactory`)
+
+We suggest to implement data loaders as stateless objects, so you would not have any issues with thread safety.
+
