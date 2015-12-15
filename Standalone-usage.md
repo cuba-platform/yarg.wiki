@@ -94,5 +94,4 @@ The report's xml:
 ```
 
 The report's template:
-![Users template](/Haulmont/yarg/wiki/documents/users-template.xlsx)
-
+[Users template](/Haulmont/yarg/wiki/documents/users-template.xlsx)
