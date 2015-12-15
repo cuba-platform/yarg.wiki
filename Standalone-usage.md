@@ -58,7 +58,7 @@ primary key (login)
 
 We need to generate a report, showing users with specific role. The default role for the report is "admin" role.
 
-The report's xml:
+Let's create the report's xml:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <report name="report">
@@ -93,5 +93,4 @@ The report's xml:
 </report>
 ```
 
-The report's template:
-[Users template](/Haulmont/yarg/wiki/documents/users-template.xlsx)
+Then we need to create the report's [tempalte](/Haulmont/yarg/wiki/documents/users-template.xlsx)
