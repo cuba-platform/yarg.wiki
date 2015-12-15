@@ -71,18 +71,8 @@ We need to a report, showing users with specific role. The default role for the 
     <formats/>
     <rootBand name="Root" orientation="H">
         <bands>
-            <band name="Header1" orientation="H"/>
-			<band name="Band1" orientation="H">
-                <bands/>
-                <queries>
-                    <query name="Data_set_1" type="groovy">
-                        <script>return [['name':'John', 'Surname':'Smith', 'login' : 'jsmith'], ['name':'Bill', 'Surname':'Simpson', 'login' : 'bsimpson']]</script>
-                    </query>
-                </queries>
-            </band>
-            <band name="Split" orientation="H"/>
-			<band name="Header2" orientation="H"/>
-			<band name="Band2" orientation="H">
+            <band name="Header" orientation="H"/>
+			<band name="Band" orientation="H">
                 <bands/>
                 <queries>
                     <query name="Data_set_1" type="sql">
