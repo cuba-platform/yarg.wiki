@@ -29,7 +29,7 @@ cuba.reporting.openoffice.timeout=60                                 #timeout fo
 cuba.reporting.openoffice.displayDeviceAvailable=false               #just leave it as is)
 ```
 
-The path of the **reporting.properties** should be passed as **-prop** option of command line.
+The path of the **reporting.properties** should be passed as **-prop** argument of command line.
 
 ```bash
 yarg -prop PATH_TO_PROPERTIES/reporting.properties -rp PATH_TO_YOUR_REPORT_XML -op PATH_FOR_OUTPUT -PparamName=ParamValue
