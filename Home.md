@@ -18,7 +18,7 @@ We have developed our own reporting engine (as part of our [CUBA] (https://www.c
 2. **Yarg** allows users to use world standard applciations to create report templates: MS Excel and Word as well as surely OpenOffice/LibreOffice. 
 3. **Yarg** has same rules for all supported formats: xls, xlsx, doc, docx, odt, html, ftl. This allow you to change template or data loader type, and report will work fine. 
 4. **Yarg** allows to extend, override or add new functionallity.
-5. **Yarg** has simple console interface which allows to use it outside of Java world.
+5. **Yarg** has simple console interface which allows to use it outside of Java world. For more information please see the [topic](/Haulmont/yarg/wiki/Standalone-usage).
 6. **Yarg** allows you to store report structure in simple xml (which allows to store reports in VCS).
 7. **Yarg** uses Groovy and it allows you to change complex reports logic at runtime.
 8. **Yarg** is fully embeddable. It can deal with any dependency injection frameworks (Spring, Guice, etc).
