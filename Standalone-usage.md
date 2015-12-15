@@ -39,3 +39,47 @@ The path of the **reporting.properties** should be passed as **-prop** argument 
 ```bash
 yarg -prop PATH_TO_PROPERTIES/reporting.properties -rp PATH_TO_YOUR_REPORT_XML -op PATH_FOR_OUTPUT -PparamName=ParamValue
 ```
+
+#Example
+
+Let's consider simple example of standalone usage
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<report name="report">
+    <templates>
+        <template code="DEFAULT" documentName="users-template.xlsx" documentPath="D:/temp/yarg/users-template.xlsx" outputType="xlsx"
+                  outputNamePattern="users.xlsx"/>
+    </templates>
+    <parameters>
+        <parameter name="Role" alias="role" required="true" class="java.lang.String" defaultValue="admin"/>
+    </parameters>
+    <formats/>
+    <rootBand name="Root" orientation="H">
+        <bands>
+            <band name="Header1" orientation="H"/>
+			<band name="Band1" orientation="H">
+                <bands/>
+                <queries>
+                    <query name="Data_set_1" type="groovy">
+                        <script>return [['name':'John', 'Surname':'Smith', 'login' : 'jsmith'], ['name':'Bill', 'Surname':'Simpson', 'login' : 'bsimpson']]</script>
+                    </query>
+                </queries>
+            </band>
+            <band name="Split" orientation="H"/>
+			<band name="Header2" orientation="H"/>
+			<band name="Band2" orientation="H">
+                <bands/>
+                <queries>
+                    <query name="Data_set_1" type="sql">
+                        <script>
+							select u.login, u.name, u.surname from users u where u.role = ${role}
+						</script>
+                    </query>
+                </queries>
+            </band>
+        </bands>
+        <queries/>
+    </rootBand>
+</report>
+```
