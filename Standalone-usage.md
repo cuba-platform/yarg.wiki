@@ -56,8 +56,9 @@ primary key (login)
 );
 ```
 
-We need to a report, showing users with specific role. The default role for the report is "admin" role.
+We need to generate a report, showing users with specific role. The default role for the report is "admin" role.
 
+The report's xml:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <report name="report">
@@ -92,4 +93,6 @@ We need to a report, showing users with specific role. The default role for the 
 </report>
 ```
 
+The report's template:
+![overview](/Haulmont/yarg/wiki/documents/users-template.xlsx)
 
