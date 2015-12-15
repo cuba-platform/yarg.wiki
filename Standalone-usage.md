@@ -1,3 +1,5 @@
+# General info
+
 One of YARG features is ability to use it as standalone application.
 
 In this case you can run your reports from command line or from any types of applciations.
@@ -12,6 +14,8 @@ There are few steps to start use it this way.
 yarg -rp PATH_TO_YOUR_REPORT_XML -op PATH_FOR_OUTPUT -PparamName=ParamValue
 ```
 *Please note, that if you path date to params, it should have one of the following formats: ```dd/MM/yyyy``` or ```dd/MM/yyyy hh:mm```*.
+
+# Database usage
 
 If you need to use database queries, you should do the following steps (the example is for PostgreSQL database): 
 
