@@ -93,4 +93,9 @@ Let's create the report's xml:
 </report>
 ```
 
-Then we need to create the report's [tempalte](/Haulmont/yarg/wiki/documents/users-template.xlsx)
+Then we need to create the report's [template](/Haulmont/yarg/wiki/documents/users-template.xlsx)
+
+When the above is finished we can run the report.
+```bash
+yarg -prop /temp/yarg/bin/reporting.properties -rp /temp/yarg/users.xml -op /temp/yarg/result.xlsx
+```
