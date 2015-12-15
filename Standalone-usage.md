@@ -42,7 +42,17 @@ yarg -prop PATH_TO_PROPERTIES/reporting.properties -rp PATH_TO_YOUR_REPORT_XML -
 
 #Example
 
-Let's consider simple example of standalone usage
+Let's consider the example of standalone usage
+
+```sql
+create table users (
+login varchar(50),
+name varchar(50),
+surname varchar(50),
+role varchar(50),
+primary key (login) 
+);
+```
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
