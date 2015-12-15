@@ -11,6 +11,7 @@ There are few steps to start use it this way.
 ```bash
 yarg -rp PATH_TO_YOUR_REPORT_XML -op PATH_FOR_OUTPUT -PparamName=ParamValue
 ```
+*Please note, that if you path date to params, it should have one of the following formats: ```dd/MM/yyyy``` or ```dd/MM/yyyy hh:mm```*.
 
 If you need to use database queries, you should do the following steps (the example is for PostgreSQL database): 
 
