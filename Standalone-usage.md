@@ -8,4 +8,4 @@ There are few steps to start use it this way.
 3. Run the reporting engine with the following command:
 ```bash
 yarg -rp PATH_TO_YOUR_REPORT_XML -op PATH_FOR_OUTPUT
-```bash
+```
