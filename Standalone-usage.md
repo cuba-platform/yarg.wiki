@@ -14,7 +14,7 @@ yarg -rp PATH_TO_YOUR_REPORT_XML -op PATH_FOR_OUTPUT -PparamName=ParamValue
 
 If you need to use database queries, you should do the following steps (the example is for PostgreSQL database): 
 
-1. Put JDBC driver JAR to the **lib** subfolder. For PostgreSQL it would be postgresql-9.4.jar 
+1. Put JDBC driver JAR to the **lib** subfolder. For PostgreSQL it would be [postgresql-9.4.jar](http://search.maven.org/remotecontent?filepath=org/postgresql/postgresql/9.4-1206-jdbc42/postgresql-9.4-1206-jdbc42.jar) 
 2. Add the JDBC driver JAR's path to CLASSPATH variable in the executable script (yarg or yarg.bat). For PostgreSQL you should add ```%APP_HOME%\lib\postgresql-9.4.jar```. Please note, that separators are different for Linux(:) and Windows(;)
 3. Create the **reporting.properties** file somewhere. The file should contain the following properties
 
