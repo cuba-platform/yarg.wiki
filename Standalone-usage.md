@@ -62,7 +62,8 @@ We need to a report, showing users with specific role. The default role for the 
 <?xml version="1.0" encoding="UTF-8"?>
 <report name="report">
     <templates>
-        <template code="DEFAULT" documentName="users-template.xlsx" documentPath="D:/temp/yarg/users-template.xlsx" outputType="xlsx"
+        <template code="DEFAULT" documentName="users-template.xlsx" 
+		documentPath="D:/temp/yarg/users-template.xlsx" outputType="xlsx"
                   outputNamePattern="users.xlsx"/>
     </templates>
     <parameters>
