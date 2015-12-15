@@ -42,7 +42,9 @@ yarg -prop PATH_TO_PROPERTIES/reporting.properties -rp PATH_TO_YOUR_REPORT_XML -
 
 #Example
 
-Let's consider the example of standalone usage
+Let's consider the example of standalone usage:
+
+We have the **users** table in the database.
 
 ```sql
 create table users (
@@ -53,6 +55,8 @@ role varchar(50),
 primary key (login) 
 );
 ```
+
+We need to a report, showing users with specific role. The default role for the report is "admin" role.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -93,3 +97,4 @@ primary key (login)
     </rootBand>
 </report>
 ```
+
