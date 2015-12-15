@@ -67,7 +67,7 @@ We need to a report, showing users with specific role. The default role for the 
     </templates>
     <parameters>
         <parameter name="Role" alias="role" required="true" 
-           class="java.lang.String" defaultValue="admin"/>
+		class="java.lang.String" defaultValue="admin"/>
     </parameters>
     <formats/>
     <rootBand name="Root" orientation="H">
@@ -78,10 +78,10 @@ We need to a report, showing users with specific role. The default role for the 
                 <queries>
                     <query name="Data_set_1" type="sql">
                         <script>
-			    select u.login, u.name, u.surname 
-                            from users u 
-                            where u.role = ${role}
-			</script>
+							select u.login, u.name, u.surname 
+							from users u 
+							where u.role = ${role}
+						</script>
                     </query>
                 </queries>
             </band>
