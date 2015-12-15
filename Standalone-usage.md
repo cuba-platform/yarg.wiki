@@ -9,14 +9,14 @@ There are few steps to start use it this way.
 3. Run the reporting engine with the following command:
 
 ```bash
-yarg -rp PATH_TO_YOUR_REPORT_XML -op PATH_FOR_OUTPUT -PparamName=ParamValue
+yarg -prop PROPERTIES_FILE_PATH -rp PATH_TO_YOUR_REPORT_XML -op PATH_FOR_OUTPUT -PparamName=ParamValue
 ```
 
 If you need to use database queries, you should do the following steps (the example is for PostgreSQL database): 
 
 1. Put JDBC driver JAR to the **lib** subfolder. For PostgreSQL it would be postgresql-9.4.jar 
 2. Add the JDBC driver JAR's path to CLASSPATH variable in the executable script (yarg or yarg.bat). For PostgreSQL you should add ```%APP_HOME%\lib\postgresql-9.4.jar```. Please note, that separators are different for Linux(:) and Windows(;)
-3. Put the reporting.properties file to the **bin** subfolder. The file should contain the following properties
+3. Put the *reporting.properties* file somewhere. The file should contain the following properties
 
 ```
 cuba.reporting.sql.driver=org.postgresql.Driver                      #PostgreSQL driver name
