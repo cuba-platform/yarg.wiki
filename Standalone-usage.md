@@ -2,11 +2,11 @@
 
 One of YARG features is ability to use it as standalone application.
 
-In this case you can run your reports from command line or from any types of applciations.
+In this case you can run your reports from command line or from any types of applications.
 
 There are few steps to start use it this way.
 
-1. Download latest applciation distributive from [releases](https://github.com/Haulmont/yarg/releases)
+1. Download latest application distributive from [releases](https://github.com/Haulmont/yarg/releases)
 2. Unzip the content to some folder
 3. Run the reporting engine with the following command:
 
