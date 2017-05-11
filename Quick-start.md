@@ -97,7 +97,7 @@ Let's run report and see the results.
 
   ![overview](/Haulmont/yarg/wiki/pictures/quick-xlsx/results.png) 
 
-You can see the [xml] (/Haulmont/yarg/blob/master/core/test/sample/incomes/incomes.xml), [xlsx] (/Haulmont/yarg/blob/master/core/test/sample/incomes/incomes.xlsx) and [java](/Haulmont/yarg/blob/master/core/test/sample/incomes/IncomesTest.java) code in samples folder.
+You can see the [xml](/Haulmont/yarg/blob/master/core/test/sample/incomes/incomes.xml), [xlsx](/Haulmont/yarg/blob/master/core/test/sample/incomes/incomes.xlsx) and [java](/Haulmont/yarg/blob/master/core/test/sample/incomes/IncomesTest.java) code in samples folder.
 
 # Docx report
 
@@ -166,4 +166,4 @@ Now let's see the results of running this code.
 
 ![overview](/Haulmont/yarg/wiki/pictures/quick-docx/results.png)
 
-You can see the [docx] (/Haulmont/yarg/blob/master/core/modules/core/test/sample/invoice/invoice.docx) and [java](/Haulmont/yarg/blob/master/core/modules/core/test/sample/invoice/InvoiceTest.java) code in samples folder.
+You can see the [docx](/Haulmont/yarg/blob/master/core/modules/core/test/sample/invoice/invoice.docx) and [java](/Haulmont/yarg/blob/master/core/modules/core/test/sample/invoice/InvoiceTest.java) code in samples folder.
