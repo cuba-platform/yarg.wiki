@@ -1,9 +1,9 @@
 # Introduction to **Yarg**
 This library has been developed to simplify reports generation. In short, it allows to create a template in most common formats (doc, docs, xls, xlsx, html, ftl, csv) or a custom text format and fill it with data loaded by sql, groovy or other means.
 
-**Yarg** introduces generic report structure, describing how to load data, how to structurize it, how to convert it and how to show it to user. Details are in [**Data structure**] (/Haulmont/yarg/wiki#data-structure) section.
+**Yarg** introduces generic report structure, describing how to load data, how to structurize it, how to convert it and how to show it to user. Details are in [**Data structure**](/Haulmont/yarg/wiki#data-structure) section.
 
-**Yarg** splits report generation process into several steps - data loading, data conversion, templates filling. On each step you can select certain sort of actions to do. So each of these steps introduces a concept in the library: data loading introduces ReportDataLoader abstraction, data conversion introduces ReportFieldsConverter abstraction, templates filling introduces ReportFormatter abstraction. This is descibed in [**Data loaders**] (/Haulmont/yarg/wiki#data-loaders) and [**Formatters**] (/Haulmont/yarg/wiki#formatters) sections.
+**Yarg** splits report generation process into several steps - data loading, data conversion, templates filling. On each step you can select certain sort of actions to do. So each of these steps introduces a concept in the library: data loading introduces ReportDataLoader abstraction, data conversion introduces ReportFieldsConverter abstraction, templates filling introduces ReportFormatter abstraction. This is descibed in [**Data loaders**](/Haulmont/yarg/wiki#data-loaders) and [**Formatters**](/Haulmont/yarg/wiki#formatters) sections.
 
 [See the quick start](/Haulmont/yarg/wiki/Quick-start)
 
@@ -11,7 +11,7 @@ This library has been developed to simplify reports generation. In short, it all
 
 From our point of view the main trend of software engineering today is reducing the costs of development. By cost we mean time spent by developers on support existing code or writing it from scratch. This library has been developed to simplify a very common task - report generation.
 
-We have developed our own reporting engine (as part of our [CUBA] (https://www.cuba-platform.com/) platform), because no **free** solution we could find has satisfied the requirements of our projects in terms of features and flexibility. These projects are usually enterprise applications (like document management, automation or information systems). 
+We have developed our own reporting engine (as part of our [CUBA](https://www.cuba-platform.com/) platform), because no **free** solution we could find has satisfied the requirements of our projects in terms of features and flexibility. These projects are usually enterprise applications (like document management, automation or information systems). 
 
 0. **Yarg** is a ready solution, used in most of our projects.
 1. **Yarg** offers more than template processing, it can also manage data loading and transformation.
@@ -37,7 +37,7 @@ Just add the following dependency to your project
 
 # How to build it from sources?
 
-The only thing you need to build **Yarg** is installed [Gradle 1+] (http://www.gradle.org/). 
+The only thing you need to build **Yarg** is installed [Gradle 1+](http://www.gradle.org/). 
 
 When you have installed it, just run `gradle assemble` in the folder containing build.gradle file.
 
