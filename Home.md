@@ -89,7 +89,7 @@ Template files contain special placeholders describing the data which they will 
 
 [See more about formatters](/Haulmont/yarg/wiki/Formatters)
 
-#Samples
+# Samples
 
 [Incomes](/Haulmont/yarg/blob/master/core/modules/core/test/sample/incomes/IncomesTest.java)
 
