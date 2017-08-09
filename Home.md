@@ -11,35 +11,69 @@ This library has been developed to simplify reports generation. In short, it all
 
 From our point of view the main trend of software engineering today is reducing the costs of development. By cost we mean time spent by developers on support existing code or writing it from scratch. This library has been developed to simplify a very common task - report generation.
 
-We have developed our own reporting engine (as part of our [CUBA](https://www.cuba-platform.com/) platform), because no **free** solution we could find has satisfied the requirements of our projects in terms of features and flexibility. These projects are usually enterprise applications (like document management, automation or information systems). 
+We have developed our own reporting engine (as part of our [CUBA](https://www.cuba-platform.com/) platform), because no **free** solution we could find has satisfied the requirements of our projects in terms of features and flexibility. These projects are usually enterprise applications (like document management, automation or information systems).
 
 0. **Yarg** is a ready solution, used in most of our projects.
 1. **Yarg** offers more than template processing, it can also manage data loading and transformation.
-2. **Yarg** allows users to use world standard applciations to create report templates: MS Excel and Word as well as surely OpenOffice/LibreOffice. 
-3. **Yarg** has same rules for all supported formats: xls, xlsx, doc, docx, odt, html, ftl. This allow you to change template or data loader type, and report will work fine. 
+2. **Yarg** allows users to use world standard applciations to create report templates: MS Excel and Word as well as surely OpenOffice/LibreOffice.
+3. **Yarg** has same rules for all supported formats: xls, xlsx, doc, docx, odt, html, ftl. This allow you to change template or data loader type, and report will work fine.
 4. **Yarg** allows to extend, override or add new functionallity.
 5. **Yarg** has simple console interface which allows to use it outside of Java world. For more information please see the [topic](/Haulmont/yarg/wiki/Standalone-usage).
 6. **Yarg** allows you to store report structure in simple xml (which allows to store reports in VCS).
 7. **Yarg** uses Groovy and it allows you to change complex reports logic at runtime.
 8. **Yarg** is fully embeddable. It can deal with any dependency injection frameworks (Spring, Guice, etc).
-9. The main use case for **Yarg** is using it as an embedded reporting engine in your application. It does not have a visual interface, but its data structure is simple so that if needed, you can easily create the interface using UI framework and design approach of your choice. 
+9. The main use case for **Yarg** is using it as an embedded reporting engine in your application. It does not have a visual interface, but its data structure is simple so that if needed, you can easily create the interface using UI framework and design approach of your choice.
 
 # How to include binaries to my project?
 
-Just add the following dependency to your project
+Yarg versions are distributed using public Bintray Maven repository: http://dl.bintray.com/cuba-platform/main
+
+There are two release lines:
+
+* 2.0+ version requires Java 8.
+* 1.0+ version requires Java 6.
+
+You can find the complete list of versions here: https://bintray.com/cuba-platform/main/yarg
+
+__Gradle:__
+```groovy
+repositories {
+    maven {
+        url "http://dl.bintray.com/cuba-platform/main"
+    }
+}
+...
+dependencies {
+    compile 'com.haulmont.yarg:yarg:2.0.1'
+}
+```
+
+__Maven:__
 ```xml
+<repositories>
+    <repository>
+        <snapshots>
+            <enabled>false</enabled>
+        </snapshots>
+        <id>bintray-cuba-platform-main</id>
+        <name>bintray</name>
+        <url>http://dl.bintray.com/cuba-platform/main</url>
+    </repository>
+</repositories>
+...
 <dependency>
     <groupId>com.haulmont.yarg</groupId>
     <artifactId>yarg</artifactId>
-    <version>1.0.59</version>
+    <version>2.0.1</version>
+    <type>pom</type>
 </dependency>
 ```
 
 # How to build it from sources?
 
-The only thing you need to build **Yarg** is installed [Gradle 1+](http://www.gradle.org/). 
+We use Gradle to build YARG. You don't need to download and install it.
 
-When you have installed it, just run `gradle assemble` in the folder containing build.gradle file.
+Just run `gradlew assemble` in the `./core` folder (it contains build.gradle file). Appropriate version of Gradle will be downloaded automatically.
 
 The resulting jar file will be placed to the `./core/build/libs` folder.
 
@@ -48,7 +82,7 @@ Report is an object constructed from several parts.
 * ReportParameters are user defined parameters for data loading and report generation. The values for those parameters should be provided when report is invoked.
 * ReportBands are tree organized (parent - children) entities which describe how to load data to fill some template region.
 * ReportQueries are contained within bands and describe certain query (sql, groovy, etc)
-* ReportTemplates are documents (doc,docx,xls,xlsx,html or any other text format) with special markup. 
+* ReportTemplates are documents (doc,docx,xls,xlsx,html or any other text format) with special markup.
 * ReportFieldFormats convert loaded data into appropriate format (date format, decimal format, etc).
 
 [See more about data structure](/Haulmont/yarg/wiki/Structure)
@@ -65,7 +99,7 @@ This data loader loads data from SQL-compatible databases. See example below.
 
 ```sql
 select u.user_name as name, u.user_login as login, u.user_email as email
-from users u 
+from users u
 where u.create_date < ${param1}
 ```
 
@@ -83,7 +117,7 @@ return [[
 [See more about data loaders](/Haulmont/yarg/wiki/Data-loaders)
 
 # Formatters
-**Yarg** provides following formatters by default: DocFormatter, DocxFormatter, HtmlFormatter, XLSFormatter, XlsxFormatter - each processing corresponding type of template file. 
+**Yarg** provides following formatters by default: DocFormatter, DocxFormatter, HtmlFormatter, XLSFormatter, XlsxFormatter - each processing corresponding type of template file.
 
 Template files contain special placeholders describing the data which they will be replaced with. Placeholders can have the following forms **${fieldName}**, **${BandName.fieldName}**
 
