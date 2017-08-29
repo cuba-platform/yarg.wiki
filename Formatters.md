@@ -20,13 +20,13 @@ Also bands are organized in tree-like structure, so some bands can be nested to 
 2. Write all first row's children rows.
 3. Write the next row of parent band.
 
-See the example of usage children bands: [template](/Haulmont/yarg/blob/master/core/modules/core/test/sample/financedetails/breakdown.xls), [Java code](/Haulmont/yarg/blob/master/core/modules/core/test/sample/financedetails/BreakdownTest.java), [report xml] (/Haulmont/yarg/blob/master/core/modules/core/test/sample/financedetails/breakdown.xml).
+See the example of usage children bands: [template](/Haulmont/yarg/blob/master/core/modules/core/test/sample/financedetails/breakdown.xls), [Java code](/Haulmont/yarg/blob/master/core/modules/core/test/sample/financedetails/BreakdownTest.java), [report xml](/Haulmont/yarg/blob/master/core/modules/core/test/sample/financedetails/breakdown.xml).
 
 Xlsx formatter supports formulas and charts. All formulas and charts should be placed in named ranges linked with bands.
 
-[Xlsx charts] (/Haulmont/yarg/wiki/Xlsx-Charts-creation) 
+[Xlsx charts](/Haulmont/yarg/wiki/Xlsx-Charts-creation) 
 
-[The quick start guide] (/Haulmont/yarg/wiki/Quick-start#xlsx-report) contains a simple example of report creation.
+[The quick start guide](/Haulmont/yarg/wiki/Quick-start#xlsx-report) contains a simple example of report creation.
 
 ### Inlining html
 
@@ -34,7 +34,7 @@ Xlsx formatter supports formulas and charts. All formulas and charts should be p
 
 ### Inlining images
 
-The images inlining mechanism for xlsx formatter is similar to mechanism for docx described [here] (/Haulmont/yarg/wiki/Formatters#inlining-images)
+The images inlining mechanism for xlsx formatter is similar to mechanism for docx described [here](/Haulmont/yarg/wiki/Formatters#inlining-images)
 
 # Docx formatter
 
@@ -44,7 +44,7 @@ Docx formatter replaces **${BandName.fieldName}** aliases with values from suita
 
 Docx template also supports growing tables. You should add **##band=BandName** marker to the **first** cell of table to link table with some band. Then you can place **${fieldName}** aliases to the table and they will be automatically replaced with the values from suitable band. 
 
-[The quick start guide] (/Haulmont/yarg/wiki/Quick-start#docx-report) contains a simple example of report creation
+[The quick start guide](/Haulmont/yarg/wiki/Quick-start#docx-report) contains a simple example of report creation
 
 ### Inlining html
 
