@@ -115,7 +115,7 @@ return [[
 ]]
 ```
 ## JsonDataLoader
-TODO
+This data loader can load data from arbitrary JSON structure using JsonPath. You can see more details [here](https://github.com/cuba-platform/yarg/wiki/Data-loaders#json-data-loader).
 
 [See more about data loaders](/Haulmont/yarg/wiki/Data-loaders)
 
