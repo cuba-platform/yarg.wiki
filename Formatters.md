@@ -104,3 +104,8 @@ cuba.reporting.openoffice.ports=8100,8101
 ```
 
 # Html formatter
+TODO
+# CSV formatter
+TODO
+# Jasper formatter
+TODO
