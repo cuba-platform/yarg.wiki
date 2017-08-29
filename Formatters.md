@@ -54,7 +54,7 @@ You should take the following steps
 1. Load html into some band's field
 2. Create a field formatter which points to this field and has **${html}** as format value. 
 
-You can see an example of html inlining in [quick start] (/Haulmont/yarg/wiki/Quick-start#template-1) (the field ${Main.signature}).
+You can see an example of html inlining in [quick start](/Haulmont/yarg/wiki/Quick-start#template-1) (the field ${Main.signature}).
 
 ### Inlining images
 
@@ -71,11 +71,11 @@ See the list `com.haulmont.yarg.formatters.impl.AbstractFormatter#contentInliner
 
 # Xls formatter
 
-Xls formatter has similar featiures and requirements as [xlsx formatter] (/Haulmont/yarg/wiki/Formatters#xlsx-formatter). The only difference is that xls formatter does not support charts.
+Xls formatter has similar featiures and requirements as [xlsx formatter](/Haulmont/yarg/wiki/Formatters#xlsx-formatter). The only difference is that xls formatter does not support charts.
 
 # Doc formatter
 
-Doc formatter has similar features and requirements as [docx formatter] (/Haulmont/yarg/wiki/Formatters#docx-formatter). 
+Doc formatter has similar features and requirements as [docx formatter](/Haulmont/yarg/wiki/Formatters#docx-formatter). 
 
 ## Warning
 **DocFormatter uses OpenOffice API to create reports. If you need to produce doc or odt templates - you must  install OpenOffice or LibreOffice**
