@@ -114,6 +114,8 @@ return [[
 'email':'johndoe@gmail.com'
 ]]
 ```
+## JsonDataLoader
+TODO
 [See more about data loaders](/Haulmont/yarg/wiki/Data-loaders)
 
 # Formatters
