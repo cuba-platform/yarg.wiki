@@ -117,7 +117,7 @@ return [[
 [See more about data loaders](/Haulmont/yarg/wiki/Data-loaders)
 
 # Formatters
-**Yarg** provides following formatters by default: DocFormatter, DocxFormatter, HtmlFormatter, XLSFormatter, XlsxFormatter - each processing corresponding type of template file.
+**Yarg** provides following formatters by default: DocFormatter, DocxFormatter, HtmlFormatter, XLSFormatter, XlsxFormatter, HtmlFormatter, CsvFormatter - each processing corresponding type of template file. Additionally, **Yarg** supports integration with JasperReports library, so you can create templates in Jasper and use them in **Yarg**.
 
 Template files contain special placeholders describing the data which they will be replaced with. Placeholders can have the following forms **${fieldName}**, **${BandName.fieldName}**
 
