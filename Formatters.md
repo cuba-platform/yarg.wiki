@@ -106,6 +106,53 @@ cuba.reporting.openoffice.ports=8100,8101
 # Html formatter
 TODO
 # CSV formatter
-TODO
+
+CSV formatter allows to use CSV template and produce CSV reports.
+This formatter produces one table.
+It is expected to have one entity per report.
+Template accepts two lines:
+- Header, that describes columns
+- Aliases to replace fields of given entity and to provide order of columns.
+
+Example of a csv [template](/Haulmont/yarg/blob/master/core/modules/core/test/integration/test-quote.csv).
+
+Template supports any common separators i.e. comma, semi-colon, and wrappers i.e. quotes.
+
 # Jasper formatter
-TODO
+
+Jasper formatter allows to use Jasper-kind templates *.jrxml, *.jasper as input
+and output types pdf, html, csv, doc(actual format is rtf), docx, xls, xlsx.
+
+As YARG uses its own data generator, we wrote our own Jasper data source: `JRBandDataDataSource`
+which contains data as tree with `root band` as the root.
+It is not necessary to declare it explicitly in the report, it is passed as main data source.
+
+To simplify usage of datasources and remove long package names at the report, 
+the `CubaJRFunction` class is passed to report as `CUBA` parameter. It is not necessary to declare
+this parameter in the report template, YARG adds it if it is omitted. But if you are going to compile
+template at Jasper IDE you need to declare this parameter.
+
+CUBA parameter supports two functions: 
+- `dataset` which gets subDatasource from main datasource with the same Class and can be used
+i.e. at tables or subreports as subDataset. This method searches at children of the root band 
+for the band with specified name and creates a new datasource with this band as a new root.
+Example: 
+```xml
+<subDataset name="Dataset2" uuid="6e7a11ea-d592-4182-8f91-8769b4da1f73">
+	<field name="name" class="java.lang.String"/>
+	<field name="price" class="java.lang.Integer"/>
+</subDataset>
+...
+<dataSourceExpression><![CDATA[$P{CUBA}.dataset("Dataset2")]]></dataSourceExpression>
+```
+
+- `bitmap` which transforms given byte array into ByteArrayInputStream and cat be used to put
+images into the report.
+Example: 
+```xml
+<field name="Main.image" class="java.lang.Object"/> //brought from DB as byte array
+...
+<imageExpression><![CDATA[$P{CUBA}.bitmap($F{Main.image})]]></imageExpression>
+```
+
+Example of a jasper [template](Haulmont/yarg/blob/master/core/modules/core/test/sample/invoice/invoice.jrxml).
