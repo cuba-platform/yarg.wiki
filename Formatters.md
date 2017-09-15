@@ -128,7 +128,7 @@ which contains data as tree with `root band` as the root.
 It is not necessary to declare it explicitly in the report, it is passed as main data source.
 
 To simplify usage of datasources and remove long package names at the report, 
-the `CubaJRFunction` class is passed to report as `CUBA` parameter. It is not necessary to declare
+the `CubaJRFunction` class is passed to report as `REPORTING` parameter. It is not necessary to declare
 this parameter in the report template, YARG adds it if it is omitted. But if you are going to compile
 template at Jasper IDE you need to declare this parameter.
 
@@ -143,7 +143,7 @@ Example:
 	<field name="price" class="java.lang.Integer"/>
 </subDataset>
 ...
-<dataSourceExpression><![CDATA[$P{CUBA}.dataset("Dataset2")]]></dataSourceExpression>
+<dataSourceExpression><![CDATA[$P{REPORTING}.dataset("Dataset2")]]></dataSourceExpression>
 ```
 
 - `bitmap` which transforms given byte array into ByteArrayInputStream and cat be used to put
@@ -152,7 +152,7 @@ Example:
 ```xml
 <field name="Main.image" class="java.lang.Object"/> //brought from DB as byte array
 ...
-<imageExpression><![CDATA[$P{CUBA}.bitmap($F{Main.image})]]></imageExpression>
+<imageExpression><![CDATA[$P{REPORTING}.bitmap($F{Main.image})]]></imageExpression>
 ```
 
 Example of a jasper [template](Haulmont/yarg/blob/master/core/modules/core/test/sample/invoice/invoice.jrxml).
