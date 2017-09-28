@@ -95,9 +95,9 @@ Next, we should create code which will run the report.
 
 Let's run report and see the results.
 
-  ![overview](/Haulmont/yarg/wiki/pictures/quick-xlsx/results.png) 
+  ![overview](/cuba-platform/yarg/wiki/pictures/quick-xlsx/results.png) 
 
-You can see the [xml](/Haulmont/yarg/blob/master/core/test/sample/incomes/incomes.xml), [xlsx](/Haulmont/yarg/blob/master/core/test/sample/incomes/incomes.xlsx) and [java](/Haulmont/yarg/blob/master/core/test/sample/incomes/IncomesTest.java) code in samples folder.
+You can see the [xml](/cuba-platform/yarg/blob/master/core/modules/core/test/sample/incomes/incomes.xml), [xlsx](/cuba-platform/yarg/blob/master/core/modules/core/test/sample/incomes/incomes.xlsx) and [java](/cuba-platform/yarg/blob/master/core/modules/core/test/sample/incomes/IncomesTest.java) code in samples folder.
 
 # Docx report
 
