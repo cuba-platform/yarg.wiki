@@ -155,4 +155,4 @@ Example:
 <imageExpression><![CDATA[$P{REPORTING}.bitmap($F{Main.image})]]></imageExpression>
 ```
 
-Example of a jasper [template](Haulmont/yarg/blob/master/core/modules/core/test/sample/invoice/invoice.jrxml).
+Example of a jasper [template](/Haulmont/yarg/blob/master/core/modules/core/test/sample/invoice/invoice.jrxml).
