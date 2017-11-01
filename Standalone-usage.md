@@ -93,10 +93,10 @@ Let's create the report's xml:
                 <queries>
                     <query name="Data_set_1" type="sql">
                         <script>
-							select u.login, u.name, u.surname
-							from users u
-							where u.role = ${role}
-						</script>
+			     select u.login, u.name, u.surname
+				from users u
+				where u.role = ${role}
+			</script>
                     </query>
                 </queries>
             </band>
