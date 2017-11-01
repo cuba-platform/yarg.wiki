@@ -19,10 +19,11 @@ We have developed our own reporting engine (as part of our [CUBA](https://www.cu
 3. **Yarg** has same rules for all supported formats: xls, xlsx, doc, docx, odt, html, ftl. This allow you to change template or data loader type, and report will work fine.
 4. **Yarg** allows to extend, override or add new functionallity.
 5. **Yarg** has simple console interface which allows to use it outside of Java world. For more information please see the [topic](/Haulmont/yarg/wiki/Standalone-usage).
-6. **Yarg** allows you to store report structure in simple xml (which allows to store reports in VCS).
-7. **Yarg** uses Groovy and it allows you to change complex reports logic at runtime.
-8. **Yarg** is fully embeddable. It can deal with any dependency injection frameworks (Spring, Guice, etc).
-9. The main use case for **Yarg** is using it as an embedded reporting engine in your application. It does not have a visual interface, but its data structure is simple so that if needed, you can easily create the interface using UI framework and design approach of your choice.
+6. **Yarg** has simple REST server which allows to use it as a standalone service. For more information please see the [topic](/Haulmont/yarg/wiki/Standalone-usage).
+7. **Yarg** allows you to store report structure in simple xml (which allows to store reports in VCS).
+8. **Yarg** uses Groovy and it allows you to change complex reports logic at runtime.
+9. **Yarg** is fully embeddable. It can deal with any dependency injection frameworks (Spring, Guice, etc).
+10. The main use case for **Yarg** is using it as an embedded reporting engine in your application. It does not have a visual interface, but its data structure is simple so that if needed, you can easily create the interface using UI framework and design approach of your choice.
 
 # How to include binaries to my project?
 
