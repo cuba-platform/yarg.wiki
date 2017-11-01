@@ -120,3 +120,9 @@ Then we can call the following URL:
 ```http
 http://localhost:4567/generate?report=users
 ```
+and you will receive the generated report.
+
+If we need to pass any parameters to the URL, we have to use the following syntax
+```http
+http://localhost:4567/generate?report=users&params[PARAM_NAME]=PARAM_VALUE
+```
