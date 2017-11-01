@@ -2,7 +2,9 @@
 
 One of YARG features is ability to use it as a standalone application.
 
-In this case you can run your reports from command line or from any types of applications.
+In this case you have 2 options:
+1. Run your reports from command line or from any types of applications
+2. Run standalone reporting service and call GET-methods to generate reports
 
 There are few steps to start use it this way.
 
@@ -11,8 +13,14 @@ There are few steps to start use it this way.
 3. Run the reporting engine with the following command:
 
 ```bash
-yarg-console -rp PATH_TO_YOUR_REPORT_XML -op PATH_FOR_OUTPUT -PparamName=ParamValue
+yarg-console -rp PATH_TO_YOUR_REPORT_XML -op PATH_FOR_OUTPUT -PparamName=ParamValue -prop PATH_TO_YOUR_PROPERTIES_FILE
 ```
+or 
+
+```bash
+yarg-server -dir PATH_TO_DIRECTORY_WITH_YOUR_REPORTS_XMLS -port SERVER_PORT -prop PATH_TO_YOUR_PROPERTIES_FILE
+```
+
 *Please note, that if you pass date to params, it should have one of the following formats: ```dd/MM/yyyy``` or ```dd/MM/yyyy hh:mm```*.
 
 # Database usage
