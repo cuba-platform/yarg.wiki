@@ -47,6 +47,10 @@ The path of the **reporting.properties** should be passed as **-prop** argument 
 ```bash
 yarg-console -prop PATH_TO_PROPERTIES/reporting.properties -rp PATH_TO_YOUR_REPORT_XML -op PATH_FOR_OUTPUT -PparamName=ParamValue
 ```
+or 
+```bash
+yarg-server -dir PATH_TO_DIRECTORY_WITH_YOUR_REPORTS_XMLS -port SERVER_PORT -prop PATH_TO_PROPERTIES/reporting.properties 
+```
 
 # Example
 
