@@ -13,12 +13,12 @@ There are few steps to start use it this way.
 3. Run the reporting engine with the following command:
 
 ```bash
-yarg-console -rp PATH_TO_YOUR_REPORT_XML -op PATH_FOR_OUTPUT -PparamName=ParamValue -prop PATH_TO_YOUR_PROPERTIES_FILE
+yarg-console -rp PATH_TO_YOUR_REPORT_XML -op PATH_FOR_OUTPUT -PparamName=ParamValue 
 ```
 or 
 
 ```bash
-yarg-server -dir PATH_TO_DIRECTORY_WITH_YOUR_REPORTS_XMLS -port SERVER_PORT -prop PATH_TO_YOUR_PROPERTIES_FILE
+yarg-server -dir PATH_TO_DIRECTORY_WITH_YOUR_REPORTS_XMLS -port SERVER_PORT 
 ```
 
 *Please note, that if you pass date to params, it should have one of the following formats: ```dd/MM/yyyy``` or ```dd/MM/yyyy hh:mm```*.
@@ -73,7 +73,7 @@ Let's create the report's xml:
 <report name="report">
     <templates>
         <template code="DEFAULT" documentName="users-template.xlsx"
-		documentPath="D:/temp/yarg/users-template.xlsx" outputType="xlsx"
+		documentPath="/temp/yarg/users-template.xlsx" outputType="xlsx"
                   outputNamePattern="users.xlsx"/>
     </templates>
     <parameters>
@@ -104,7 +104,19 @@ Let's create the report's xml:
 
 Then we need to create the report's [template](/Haulmont/yarg/wiki/documents/users-template.xlsx)
 
+## Console example
 When the above is finished we can run the report.
 ```bash
 yarg-console -prop /temp/yarg/bin/reporting.properties -rp /temp/yarg/users.xml -op /temp/yarg/result.xlsx
+```
+
+## Reporting service example
+When the above is finished we can run the reporting service.
+```bash
+yarg-server -prop /temp/yarg/bin/reporting.properties -dir /temp/yarg/users.xml -port 4567
+```
+Then we can call the following URL:
+
+```http
+http://localhost:4567/generate?report=users
 ```
