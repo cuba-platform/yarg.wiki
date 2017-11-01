@@ -4,7 +4,7 @@ One of YARG features is ability to use it as a standalone application.
 
 In this case you have 2 options:
 1. Run your reports from command line or from any types of applications
-2. Run standalone reporting service and call GET-methods to generate reports
+2. Run standalone reporting service and call GET methods to generate reports
 
 There are few steps to start use it this way.
 
