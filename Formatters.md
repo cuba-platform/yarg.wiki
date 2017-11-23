@@ -134,8 +134,9 @@ Doc formatter has similar features and requirements as [docx formatter](/Haulmon
 
 ## Warning
 **DocFormatter uses OpenOffice API to create reports. If you need to produce doc or odt templates - you must  install OpenOffice or LibreOffice**
+**YARG also can use OpenOffice API to convert XLSX, XLS, DOCX, DOC, ODT documents to PDF**
 
-## How to integrate
+## How to integrate Open/Libre Office
 
 There are several ways to setup integration with Open Office in Yarg.
 
@@ -152,7 +153,7 @@ DefaultFormatterFactory factory = new DefaultFormatterFactory();
 factory.setOfficeIntegration(officeIntegration);
 ```
 
-3. If you use **Yarg** from console - you should fill office path and ports in properties file
+3. If you use **Yarg** from console or as standalone server - you should fill office path and ports in properties file
 ```
 cuba.reporting.openoffice.path=/usr/lib/openoffice/program
 cuba.reporting.openoffice.ports=8100,8101
