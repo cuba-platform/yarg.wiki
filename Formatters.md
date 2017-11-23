@@ -69,9 +69,6 @@ To use this ability you should create a field format for field which contain ima
 3. You can also create and register your own content inliner. 
 See the list `com.haulmont.yarg.formatters.impl.AbstractFormatter#contentInliners` where you can add your own inliners during formatter construction. 
 
-# Html formatter
-TODO
-
 # CSV formatter
 
 CSV formatter allows to use CSV template and produce CSV reports.
@@ -123,6 +120,9 @@ Example:
 ```
 
 Example of a jasper [template](/Haulmont/yarg/blob/master/core/modules/core/test/sample/invoice/invoice.jrxml).
+
+# Html formatter
+TODO
 
 # Xls formatter
 
