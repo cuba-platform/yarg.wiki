@@ -133,8 +133,9 @@ Xls formatter has similar featiures and requirements as [xlsx formatter](/Haulmo
 Doc formatter has similar features and requirements as [docx formatter](/Haulmont/yarg/wiki/Formatters#docx-formatter). 
 
 ## Warning
-**DocFormatter uses OpenOffice API to create reports. If you need to produce doc or odt templates - you must  install OpenOffice or LibreOffice**
-**YARG also can use OpenOffice API to convert XLSX, XLS, DOCX, DOC, ODT documents to PDF**
+**DocFormatter uses OpenOffice API to create reports. If you need to produce doc or odt templates - you must  install OpenOffice or LibreOffice.**
+
+**YARG also can use OpenOffice API to convert XLSX, XLS, DOCX, DOC, ODT documents to PDF.**
 
 ## How to integrate Open/Libre Office
 
