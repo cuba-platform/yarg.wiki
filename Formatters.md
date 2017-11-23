@@ -69,42 +69,9 @@ To use this ability you should create a field format for field which contain ima
 3. You can also create and register your own content inliner. 
 See the list `com.haulmont.yarg.formatters.impl.AbstractFormatter#contentInliners` where you can add your own inliners during formatter construction. 
 
-# Xls formatter
-
-Xls formatter has similar featiures and requirements as [xlsx formatter](/Haulmont/yarg/wiki/Formatters#xlsx-formatter). The only difference is that xls formatter does not support charts.
-
-# Doc formatter
-
-Doc formatter has similar features and requirements as [docx formatter](/Haulmont/yarg/wiki/Formatters#docx-formatter). 
-
-## Warning
-**DocFormatter uses OpenOffice API to create reports. If you need to produce doc or odt templates - you must  install OpenOffice or LibreOffice**
-
-## How to integrate
-
-There are several ways to setup integration with Open Office in Yarg.
-
-1. Pass `com.haulmont.yarg.formatters.impl.doc.connector.OfficeIntegrationAPI` implementation to doc formatter's construnctor.
-```java
-OfficeIntegrationAPI officeIntegration = new OfficeIntegration("/usr/lib/openoffice/program", 8100, 8101)
-DocFormatter docFormatter = new DocFormatter(factoryInput, officeIntegration);
-```
-
-2. If you use `com.haulmont.yarg.formatters.factory.DefaultFormatterFactory`, you can set officeIntegration  to the factory.
-```java
-OfficeIntegrationAPI officeIntegration = new OfficeIntegration("/usr/lib/openoffice/program", 8100, 8101)
-DefaultFormatterFactory factory = new DefaultFormatterFactory();
-factory.setOfficeIntegration(officeIntegration);
-```
-
-3. If you use **Yarg** from console - you should fill office path and ports in properties file
-```
-cuba.reporting.openoffice.path=/usr/lib/openoffice/program
-cuba.reporting.openoffice.ports=8100,8101
-```
-
 # Html formatter
 TODO
+
 # CSV formatter
 
 CSV formatter allows to use CSV template and produce CSV reports.
@@ -156,3 +123,37 @@ Example:
 ```
 
 Example of a jasper [template](/Haulmont/yarg/blob/master/core/modules/core/test/sample/invoice/invoice.jrxml).
+
+# Xls formatter
+
+Xls formatter has similar featiures and requirements as [xlsx formatter](/Haulmont/yarg/wiki/Formatters#xlsx-formatter). The only difference is that xls formatter does not support charts.
+
+# Doc formatter
+
+Doc formatter has similar features and requirements as [docx formatter](/Haulmont/yarg/wiki/Formatters#docx-formatter). 
+
+## Warning
+**DocFormatter uses OpenOffice API to create reports. If you need to produce doc or odt templates - you must  install OpenOffice or LibreOffice**
+
+## How to integrate
+
+There are several ways to setup integration with Open Office in Yarg.
+
+1. Pass `com.haulmont.yarg.formatters.impl.doc.connector.OfficeIntegrationAPI` implementation to doc formatter's construnctor.
+```java
+OfficeIntegrationAPI officeIntegration = new OfficeIntegration("/usr/lib/openoffice/program", 8100, 8101)
+DocFormatter docFormatter = new DocFormatter(factoryInput, officeIntegration);
+```
+
+2. If you use `com.haulmont.yarg.formatters.factory.DefaultFormatterFactory`, you can set officeIntegration  to the factory.
+```java
+OfficeIntegrationAPI officeIntegration = new OfficeIntegration("/usr/lib/openoffice/program", 8100, 8101)
+DefaultFormatterFactory factory = new DefaultFormatterFactory();
+factory.setOfficeIntegration(officeIntegration);
+```
+
+3. If you use **Yarg** from console - you should fill office path and ports in properties file
+```
+cuba.reporting.openoffice.path=/usr/lib/openoffice/program
+cuba.reporting.openoffice.ports=8100,8101
+```
