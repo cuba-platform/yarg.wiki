@@ -31,7 +31,7 @@ Yarg versions are distributed using public Bintray Maven repository: http://dl.b
 
 There are two release lines:
 
-* 2.0+ version requires Java 8.
+* 2.0+ version requires Java 8. Java 12 isn't supported.
 * 1.0+ version requires Java 6.
 
 You can find the complete list of versions here: https://bintray.com/cuba-platform/main/yarg
