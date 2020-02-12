@@ -74,7 +74,7 @@ __Maven:__
 
 We use Gradle to build YARG. You don't need to download and install it.
 
-Just run `gradlew assemble` in the `./core` folder (it contains build.gradle file). Appropriate version of Gradle will be downloaded automatically.
+Just run `gradlew assemble` in the `./core` folder (it contains build.gradle file). Appropriate version of Gradle will be downloaded automatically. Java 12 isn't supported.
 
 The resulting jar file will be placed to the `./core/build/libs` folder.
 
