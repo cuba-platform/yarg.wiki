@@ -56,16 +56,16 @@ __Maven:__
         <snapshots>
             <enabled>false</enabled>
         </snapshots>
-        <id>bintray-cuba-platform-main</id>
-        <name>bintray</name>
-        <url>http://dl.bintray.com/cuba-platform/main</url>
+        <id>repo-cuba-platform-work</id>
+        <name>repo</name>
+        <url>https://repo.cuba-platform.com/content/groups/work</url>
     </repository>
 </repositories>
 ...
 <dependency>
     <groupId>com.haulmont.yarg</groupId>
     <artifactId>yarg</artifactId>
-    <version>2.0.1</version>
+    <version>2.2.14</version>
     <type>pom</type>
 </dependency>
 ```
