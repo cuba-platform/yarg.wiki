@@ -34,18 +34,18 @@ There are two release lines:
 * 2.0+ version requires Java 8. Java 12 isn't supported.
 * 1.0+ version requires Java 6.
 
-You can find the complete list of versions here: https://bintray.com/cuba-platform/main/yarg
+You can find the complete list of versions here: https://repo.cuba-platform.com/content/groups/work/yarg
 
 __Gradle:__
 ```groovy
 repositories {
     maven {
-        url "http://dl.bintray.com/cuba-platform/main"
+        url "https://repo.cuba-platform.com/content/groups/work/"
     }
 }
 ...
 dependencies {
-    compile 'com.haulmont.yarg:yarg:2.0.1'
+    compile 'com.haulmont.yarg:yarg:2.2.14'
 }
 ```
 
