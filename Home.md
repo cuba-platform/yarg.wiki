@@ -27,14 +27,14 @@ We have developed our own reporting engine (as part of our [CUBA](https://www.cu
 
 # How to include binaries to my project?
 
-Yarg versions are distributed using public Bintray Maven repository: http://dl.bintray.com/cuba-platform/main
+Yarg versions are distributed using Nexus repository: https://repo.cuba-platform.com/content/groups/work/
 
 There are two release lines:
 
 * 2.0+ version requires Java 8. Java 12 isn't supported.
 * 1.0+ version requires Java 6.
 
-You can find the complete list of versions here: https://repo.cuba-platform.com/content/groups/work/yarg
+You can find the complete list of versions here: https://repo.cuba-platform.com/content/groups/work/com/haulmont/yarg/
 
 __Gradle:__
 ```groovy
